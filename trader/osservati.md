@@ -82,3 +82,9 @@ L'utente NON vuole ridurre ancora Xiaomi se scende: la tiene a lungo termine, pe
 ## BSP – Bending Spoons (Nasdaq, ISIN IT0005717696), aggiunta il 27/11
 
 Azienda italiana (Milano) che compra marchi internet maturi (Evernote, WeTransfer, Vimeo, AOL, Eventbrite; Mailchimp in acquisizione da Intuit per circa 3,7 miliardi $, annunciata il 20/11). IPO 1/7/2026 a 29 $; massimo circa 59,50 $ (15/10); 27/11 chiusura 45,03 $ (circa 41,20 EUR). Q3: ricavi +125% a circa 780 milioni $. Notizia (titoli Yahoo, non verificata nei dettagli): investimento di Berkshire Hathaway da circa 930 milioni $. Molto volatile (5-10% al giorno). RISCHIO: fine del lock-up di 180 giorni verso fine dicembre 2026 o inizio gennaio 2027 (data da verificare). Livelli: swing solo sopra 48 $ (circa 44 EUR) con volume alto, stop sotto il minimo dei primi 15 minuti; lungo termine: possibile piccola posizione satellite (200-300 EUR) se dopo il lock-up si stabilizza verso 35-40 $. Il guadagno sarebbe una plusvalenza compensabile.
+
+## MDT – Medtronic (NYSE, ISIN IE00BTN1Y115), aggiunta il 3/12
+
+Dispositivi medici (cardiologia, diabete, neuroscienze, robot chirurgico Hugo). Sede fiscale in Irlanda: dividendo circa 3% con doppia ritenuta (irlandese + 26%). Il 3/12 era a circa 92,30 $ (circa 85,40 EUR); un anno: minimo 73,75 $, massimo 104,96 $; media 50gg circa 95,20 $, media 200gg circa 88,00 $. L'utente pensa che salirà nei prossimi anni.
+Piano a lungo termine (dopo lo stipendio del 13-14/12, senza toccare la riserva di 1.000 EUR): 200-300 EUR in 2 tranche. Prima tranche se tiene 90-92 $; seconda sotto 85 $ (rivalutare se rompe 85 $ con notizie negative). Il guadagno sarebbe una plusvalenza compensabile.
+Swing: solo con rottura del massimo dei primi 15 minuti e prezzo sopra la media 50gg (circa 95,20 $) con volume; stop sotto il minimo dei primi 15 minuti; obiettivo 2R.
