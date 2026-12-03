@@ -88,3 +88,11 @@ Azienda italiana (Milano) che compra marchi internet maturi (Evernote, WeTransfe
 Dispositivi medici (cardiologia, diabete, neuroscienze, robot chirurgico Hugo). Sede fiscale in Irlanda: dividendo circa 3% con doppia ritenuta (irlandese + 26%). Il 3/12 era a circa 92,30 $ (circa 85,40 EUR); un anno: minimo 73,75 $, massimo 104,96 $; media 50gg circa 95,20 $, media 200gg circa 88,00 $. L'utente pensa che salirà nei prossimi anni.
 Piano a lungo termine (dopo lo stipendio del 13-14/12, senza toccare la riserva di 1.000 EUR): 200-300 EUR in 2 tranche. Prima tranche se tiene 90-92 $; seconda sotto 85 $ (rivalutare se rompe 85 $ con notizie negative). Il guadagno sarebbe una plusvalenza compensabile.
 Swing: solo con rottura del massimo dei primi 15 minuti e prezzo sopra la media 50gg (circa 95,20 $) con volume; stop sotto il minimo dei primi 15 minuti; obiettivo 2R.
+
+## Candidati swing in tendenza dal 4/12 (scansione serale del 3/12)
+
+Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello indicato, con volume; stop sempre SOTTO il prezzo attuale.
+- **ELF – e.l.f. Beauty** 125,23 $ (massimo a 6 mesi 125,58); +15% in 5 giorni, ATR 4,8%. Sopra 125,60 $: ingresso circa 126 $, stop 119,50 $, obiettivo 139 $ (2R). 4 azioni (circa 467 EUR), rischio circa 24 EUR, guadagno circa +48 EUR.
+- **TSLA – Tesla** 424,76 $ (massimo a 6 mesi 432,86). Sopra 433 $: ingresso circa 434 $, stop 418 $, obiettivo 466 $ (2R). 1 azione (circa 402 EUR), rischio circa 15 EUR, guadagno circa +30 EUR.
+- **CSX** 52,68 $ (massimo a 20 giorni 52,98). Sopra 53,00 $: ingresso circa 53,10 $, stop 51,50 $, obiettivo 56,30 $ (2R). 9 azioni (circa 442 EUR), rischio circa 13 EUR, guadagno circa +27 EUR.
+- Scartati: PANW, CRWD, NET (troppo tirati sull'allarme crittografia, +20-30% sopra la media 20gg); CSCO (+16% in 5 giorni, aspettare un ritorno verso 105 $); PG e UPS (RSI quasi 70, movimenti piccoli).
