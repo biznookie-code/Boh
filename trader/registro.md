@@ -121,3 +121,8 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - 03/12 sera: l'ordine limite di vendita Western Digital (1,5 azioni a 500 EUR, valido fino al 25/10/2027) risulta ANNULLATO da Trade Republic il 30/10 alle 19:57 per un evento societario: NON è attivo. Va reinserito se l'utente lo vuole. Attenzione: Trade Republic cancella ordini limite e stop agli eventi societari (es. stacco del dividendo); controllare dopo ogni stacco gli stop di Gilead e Travelers e reinserirli.
 - 08/12: Travelers NON venduta il 7/12 (target 380,80 EUR toccato, massimo circa 382 EUR, senza avviso). L'utente ha messo avvisi a 380 e 382 EUR; consigliato stop a 366,20 EUR (pareggio) e controllo che lo stop non sia stato cancellato dallo stacco del dividendo.
 - 08/12: l'utente voleva mediare Nvidia con 200 EUR (circa 120 EUR, media circa 143). Rimandato a giovedì 10/12: prima il deposito del bilancio trimestrale (scadenza 9/12, possibile rinvio, causa degli investitori). Rivalutare solo se i conti sono depositati in tempo e il prezzo tiene sopra circa 125 $; tranche massima 100-200 EUR, preferibilmente con lo stipendio.
+
+### 09/12 controllo 15:55 (USA)
+- Segnali sul range di apertura (primi 15 min): TTWO 242,57 $, V 440,13 $ (nuovo massimo annuale sopra 436,50 $), ELF 124,33 $, ZTS 84,86 $, RSG, WCN, CSX (deboli), GILD (posizione aperta).
+- Proposti: TTWO (ingresso 242,60 $, stop 237,50 $, obiettivo 252,80 $) e Visa (ingresso 440,10 $, stop 434,70 $, obiettivo 450,90 $). Fed alle 20:00: rischio gap.
+- Nvidia: NT 10-Q depositato il 4/12, 10-Q non ancora presente stamattina.
