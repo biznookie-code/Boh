@@ -126,3 +126,4 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - Segnali sul range di apertura (primi 15 min): TTWO 242,57 $, V 440,13 $ (nuovo massimo annuale sopra 436,50 $), ELF 124,33 $, ZTS 84,86 $, RSG, WCN, CSX (deboli), GILD (posizione aperta).
 - Proposti: TTWO (ingresso 242,60 $, stop 237,50 $, obiettivo 252,80 $) e Visa (ingresso 440,10 $, stop 434,70 $, obiettivo 450,90 $). Fed alle 20:00: rischio gap.
 - Nvidia: NT 10-Q depositato il 4/12, 10-Q non ancora presente stamattina.
+- 17:27: TTWO, ELF, ZTS e IonQ tornati sotto il massimo del range (segnali falliti). WDC e MRVL hanno rotto dopo le 15:55 ma sono posizioni in perdita (niente mediate). Resta valida solo Visa (440,10 $).
