@@ -132,3 +132,8 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - Fed 9/12: +0,25%, unanime, segnala altri 2 rialzi nel 2027. S&P chiuso piatto (7.258), Nasdaq +0,2%, semiconduttori +3,3%.
 - Nvidia ha depositato il 10-Q il 9/12 alle 22:41 (ora italiana), entro la scadenza. Chiusura 132,82 $, after-hours 134,39 $. Nel 10-Q avverte sui rischi di finanziamento dei clienti "neocloud".
 - Condizioni per la mediazione Nvidia (10-Q depositato + prezzo sopra 125 $): SODDISFATTE. Massimo 200 €, anche in 2 tranche (100 € ora + 100 € dopo lo stipendio).
+
+### 10/12 controllo 15:55 (USA)
+- Mercato debole. Rotture: ANF (175,52 $ alle 9:55 ET) e TSLA (tendenza negativa, scartato).
+- Proposto ANF: ingresso 175,80 $ (162,70 €), stop 170,40 $ (157,70 €), obiettivo 186,60 $ (172,70 €), 2,9 azioni (~475 €) oppure 1,85 azioni con 300 €.
+- Nvidia 131,76 $ (~121,90 €): mediazione da 100 € prevista oggi. Marvell 156,58 $ ≈ 144,90 €: al prezzo medio (144,86 €).
