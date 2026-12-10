@@ -139,3 +139,4 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - Nvidia 131,76 $ (~121,90 €): mediazione da 100 € prevista oggi. Marvell 156,58 $ ≈ 144,90 €: al prezzo medio (144,86 €).
 - 17:27: vendite generalizzate (S&P −1,7%, semiconduttori −2,3%) dopo il dato CPI e i timori sui data center. ANF tornato sotto il livello (172,80 $), TSLA e IonQ falliti. Nessun segnale. Travelers 396,77 $ ≈ 367,60 €, vicino allo stop a pareggio di 366,20 €.
 - 10/12 sera: l'utente ha VENDUTO Travelers (1,365374 azioni, carico 366,20 €). Prezzo di vendita da confermare domani con il portafoglio aggiornato (TRV ~396,8 $ ≈ 367,6 € alle 17:27, quindi circa a pareggio). Capitale (~500 €) destinato a Berkshire B come da piano.
+- 10/12 sera: l'utente ha investito 400 € in iShares Core MSCI World (ETF), invece di Berkshire B. Nota: i guadagni degli ETF sono redditi di capitale e NON compensano le minusvalenze.
