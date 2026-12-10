@@ -137,3 +137,4 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - Mercato debole. Rotture: ANF (175,52 $ alle 9:55 ET) e TSLA (tendenza negativa, scartato).
 - Proposto ANF: ingresso 175,80 $ (162,70 €), stop 170,40 $ (157,70 €), obiettivo 186,60 $ (172,70 €), 2,9 azioni (~475 €) oppure 1,85 azioni con 300 €.
 - Nvidia 131,76 $ (~121,90 €): mediazione da 100 € prevista oggi. Marvell 156,58 $ ≈ 144,90 €: al prezzo medio (144,86 €).
+- 17:27: vendite generalizzate (S&P −1,7%, semiconduttori −2,3%) dopo il dato CPI e i timori sui data center. ANF tornato sotto il livello (172,80 $), TSLA e IonQ falliti. Nessun segnale. Travelers 396,77 $ ≈ 367,60 €, vicino allo stop a pareggio di 366,20 €.
