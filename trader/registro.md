@@ -127,3 +127,8 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - Proposti: TTWO (ingresso 242,60 $, stop 237,50 $, obiettivo 252,80 $) e Visa (ingresso 440,10 $, stop 434,70 $, obiettivo 450,90 $). Fed alle 20:00: rischio gap.
 - Nvidia: NT 10-Q depositato il 4/12, 10-Q non ancora presente stamattina.
 - 17:27: TTWO, ELF, ZTS e IonQ tornati sotto il massimo del range (segnali falliti). WDC e MRVL hanno rotto dopo le 15:55 ma sono posizioni in perdita (niente mediate). Resta valida solo Visa (440,10 $).
+
+### 10/12 mattina
+- Fed 9/12: +0,25%, unanime, segnala altri 2 rialzi nel 2027. S&P chiuso piatto (7.258), Nasdaq +0,2%, semiconduttori +3,3%.
+- Nvidia ha depositato il 10-Q il 9/12 alle 22:41 (ora italiana), entro la scadenza. Chiusura 132,82 $, after-hours 134,39 $. Nel 10-Q avverte sui rischi di finanziamento dei clienti "neocloud".
+- Condizioni per la mediazione Nvidia (10-Q depositato + prezzo sopra 125 $): SODDISFATTE. Massimo 200 €, anche in 2 tranche (100 € ora + 100 € dopo lo stipendio).
