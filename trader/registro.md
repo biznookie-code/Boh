@@ -148,3 +148,4 @@ Valore totale investito ~25.165 € (liquidità esclusa), non realizzato ~ −4.
 - Gilead 469,98 € (+2,77%, ~3 azioni) · Nvidia 365,53 € (−19,31%, ~3,14 azioni, medio ~144 €: mediazione apparentemente NON fatta) · Marvell 321,07 € (−8,75%) · Innodata 191,98 € (−32,53%) · Nasdaq 100 100,31 € (−0,69%)
 - Travelers non più presente (venduta 10/12, prezzo da confermare). ANF non acquistata.
 - 11/12 15:55 (USA): rotture solo su MRVL (posizione in perdita, niente mediate) e MDT (+0,04%, sotto 95,20 $). Nessun segnale. Nvidia 125,29 $.
+- 11/12 17:27 (USA): rimbalzo (S&P +0,9%). Proposti: ANF (ingresso 184,70 $, stop 178,00 $, obiettivo 198,10 $, 2,77 azioni) e TTWO (ingresso 231,00 $, stop 225,00 $, obiettivo 243,00 $, 2,2 azioni; tenuta della zona 221-227 $). Venerdì: rischio gap del weekend.
