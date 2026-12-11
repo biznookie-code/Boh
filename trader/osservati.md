@@ -96,3 +96,10 @@ Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello ind
 - **TSLA – Tesla** 424,76 $ (massimo a 6 mesi 432,86). Sopra 433 $: ingresso circa 434 $, stop 418 $, obiettivo 466 $ (2R). 1 azione (circa 402 EUR), rischio circa 15 EUR, guadagno circa +30 EUR.
 - **CSX** 52,68 $ (massimo a 20 giorni 52,98). Sopra 53,00 $: ingresso circa 53,10 $, stop 51,50 $, obiettivo 56,30 $ (2R). 9 azioni (circa 442 EUR), rischio circa 13 EUR, guadagno circa +27 EUR.
 - Scartati: PANW, CRWD, NET (troppo tirati sull'allarme crittografia, +20-30% sopra la media 20gg); CSCO (+16% in 5 giorni, aspettare un ritorno verso 105 $); PG e UPS (RSI quasi 70, movimenti piccoli).
+
+## ECL – Ecolab (aggiunta l'11/12)
+- Leader mondiale in acqua, igiene e prevenzione infezioni; difensiva, dividendo da 90 anni (+14% annunciato il 2/12), esposta ai data center (raffreddamento).
+- 11/12: 305,36 $ (~283 €); massimo dell'anno 315 $ (intraday ~317 $), minimo 246 $; SMA20 306,70 $, SMA50 298,50 $, SMA200 278 $; RSI 50,6. Laterale 294–317 $.
+- Swing: SOLO rottura del massimo annuale sopra 317 $ con volume → ingresso ~317 $, stop 300 $, obiettivo 351 $ (2R), ~1,5 azioni (~440 €, rischio ~24 €).
+- Lungo termine: alternativa a Berkshire B, acquisto su ritorno verso la SMA50 (~298 $). Azione singola: le plusvalenze compensano le minusvalenze.
+- Attenzione allo stacco del dividendo (TR cancella ordini limite e stop).
