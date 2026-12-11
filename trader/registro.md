@@ -147,3 +147,4 @@ Valore totale investito ~25.165 € (liquidità esclusa), non realizzato ~ −4.
 - WDC 1.259,10 € (−17,03%) · EM IMI 1.068,62 € (−5,35%) · World Small Cap 852,23 € (−1,71%) · Uranium & Nuclear 644,24 € (−29,59%) · World Health Care 540,83 € (+17,06%)
 - Gilead 469,98 € (+2,77%, ~3 azioni) · Nvidia 365,53 € (−19,31%, ~3,14 azioni, medio ~144 €: mediazione apparentemente NON fatta) · Marvell 321,07 € (−8,75%) · Innodata 191,98 € (−32,53%) · Nasdaq 100 100,31 € (−0,69%)
 - Travelers non più presente (venduta 10/12, prezzo da confermare). ANF non acquistata.
+- 11/12 15:55 (USA): rotture solo su MRVL (posizione in perdita, niente mediate) e MDT (+0,04%, sotto 95,20 $). Nessun segnale. Nvidia 125,29 $.
