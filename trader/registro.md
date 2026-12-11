@@ -140,3 +140,10 @@ Il risultato è netto delle commissioni di acquisto e vendita (1 EUR ciascuna). 
 - 17:27: vendite generalizzate (S&P −1,7%, semiconduttori −2,3%) dopo il dato CPI e i timori sui data center. ANF tornato sotto il livello (172,80 $), TSLA e IonQ falliti. Nessun segnale. Travelers 396,77 $ ≈ 367,60 €, vicino allo stop a pareggio di 366,20 €.
 - 10/12 sera: l'utente ha VENDUTO Travelers (1,365374 azioni, carico 366,20 €). Prezzo di vendita da confermare domani con il portafoglio aggiornato (TRV ~396,8 $ ≈ 367,6 € alle 17:27, quindi circa a pareggio). Capitale (~500 €) destinato a Berkshire B come da piano.
 - 10/12 sera: l'utente ha investito 400 € in iShares Core MSCI World (ETF), invece di Berkshire B. Nota: i guadagni degli ETF sono redditi di capitale e NON compensano le minusvalenze.
+
+### 11/12 portafoglio aggiornato (screenshot TR)
+Valore totale investito ~25.165 € (liquidità esclusa), non realizzato ~ −4.080 € (−14%).
+- Xiaomi 9.647,50 € (−27,58%) · MSCI World EUR 7.254,51 € (+4,66%, fondo emergenza) · Core MSCI World USD 2.448,86 € (−0,25%, incl. 400 € del 10/12)
+- WDC 1.259,10 € (−17,03%) · EM IMI 1.068,62 € (−5,35%) · World Small Cap 852,23 € (−1,71%) · Uranium & Nuclear 644,24 € (−29,59%) · World Health Care 540,83 € (+17,06%)
+- Gilead 469,98 € (+2,77%, ~3 azioni) · Nvidia 365,53 € (−19,31%, ~3,14 azioni, medio ~144 €: mediazione apparentemente NON fatta) · Marvell 321,07 € (−8,75%) · Innodata 191,98 € (−32,53%) · Nasdaq 100 100,31 € (−0,69%)
+- Travelers non più presente (venduta 10/12, prezzo da confermare). ANF non acquistata.
