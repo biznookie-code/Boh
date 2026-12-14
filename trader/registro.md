@@ -162,3 +162,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 3. Solo segnali di qualità A (tendenza 20gg positiva, rottura netta con volume). Niente "moderati" o rimbalzi contro tendenza.
 4. Guadagno potenziale minimo +25 € per operazione.
 5. Ogni venerdì: riepilogo dei risultati di tutti i segnali (presi e non).
+
+### 14/12 — controllo USA 17:27 (prime regole qualità A)
+- Rotture ancora valide: AMZN (255,08 $ > 254,25), MDT (94,24 $ > 93,25), WDC (322,36 $ > 321,78). Fallite: V, BRK-B, BSP, GPRO.
+- Tutte SCARTATE con le nuove regole: AMZN e MDT sotto la media a 20 giorni (tendenza non positiva) e guadagno a 2R sotto 25 € (circa 15 € e 20 €); MDT ancora sotto la media 50gg 95,20 $; WDC già in portafoglio a lungo termine (niente mediate).
+- Nessuna posizione swing aperta. Nvidia 127,96 $, Marvell 155,60 $, WDC 322,36 $ a lungo termine.
