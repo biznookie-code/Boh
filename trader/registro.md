@@ -154,3 +154,11 @@ Valore totale investito ~25.165 € (liquidità esclusa), non realizzato ~ −4.
 - Gilead −3,3% (160,72 $ ≈ 149,50 €, minimo 159,01 $ ≈ 147,90 €), senza notizie negative specifiche: lo stop a 152,10 € (= prezzo di carico) è probabilmente scattato → chiusura circa a pareggio, meno la commissione. Da confermare con l'utente.
 - Rotture: AMZN (tendenza piatta), WDC (+6,7%, posizione in perdita: niente mediate), BSP (tendenza negativa). Nessun segnale valido.
 - 14/12: CONFERMATO dall'utente: stop di Gilead scattato (3 azioni, carico 152,10 €, stop 152,10 €). Risultato circa a pareggio, −1 € di commissione (prezzo esatto di esecuzione da confermare). Liquidità rientrata ~456 €. Nessuna posizione swing aperta.
+
+### 14/12 NUOVE REGOLE DI USCITA (in vigore dal 15/12, concordate con l'utente)
+Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (obiettivo toccato 2 volte senza ordine di vendita), Gilead ~0 € (salita a ~162 €, chiusa a pareggio). Problema: incassare, non trovare i titoli.
+1. Ordine collegato a ogni ingresso: stop + vendita limite all'obiettivo, subito.
+2. Incasso parziale: a +1R vendi metà e sposta lo stop a pareggio; il resto a 2R.
+3. Solo segnali di qualità A (tendenza 20gg positiva, rottura netta con volume). Niente "moderati" o rimbalzi contro tendenza.
+4. Guadagno potenziale minimo +25 € per operazione.
+5. Ogni venerdì: riepilogo dei risultati di tutti i segnali (presi e non).
