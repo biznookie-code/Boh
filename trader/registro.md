@@ -153,3 +153,4 @@ Valore totale investito ~25.165 € (liquidità esclusa), non realizzato ~ −4.
 ### 14/12 controllo 15:55 (USA)
 - Gilead −3,3% (160,72 $ ≈ 149,50 €, minimo 159,01 $ ≈ 147,90 €), senza notizie negative specifiche: lo stop a 152,10 € (= prezzo di carico) è probabilmente scattato → chiusura circa a pareggio, meno la commissione. Da confermare con l'utente.
 - Rotture: AMZN (tendenza piatta), WDC (+6,7%, posizione in perdita: niente mediate), BSP (tendenza negativa). Nessun segnale valido.
+- 14/12: CONFERMATO dall'utente: stop di Gilead scattato (3 azioni, carico 152,10 €, stop 152,10 €). Risultato circa a pareggio, −1 € di commissione (prezzo esatto di esecuzione da confermare). Liquidità rientrata ~456 €. Nessuna posizione swing aperta.
