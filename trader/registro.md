@@ -149,3 +149,7 @@ Valore totale investito ~25.165 € (liquidità esclusa), non realizzato ~ −4.
 - Travelers non più presente (venduta 10/12, prezzo da confermare). ANF non acquistata.
 - 11/12 15:55 (USA): rotture solo su MRVL (posizione in perdita, niente mediate) e MDT (+0,04%, sotto 95,20 $). Nessun segnale. Nvidia 125,29 $.
 - 11/12 17:27 (USA): rimbalzo (S&P +0,9%). Proposti: ANF (ingresso 184,70 $, stop 178,00 $, obiettivo 198,10 $, 2,77 azioni) e TTWO (ingresso 231,00 $, stop 225,00 $, obiettivo 243,00 $, 2,2 azioni; tenuta della zona 221-227 $). Venerdì: rischio gap del weekend.
+
+### 14/12 controllo 15:55 (USA)
+- Gilead −3,3% (160,72 $ ≈ 149,50 €, minimo 159,01 $ ≈ 147,90 €), senza notizie negative specifiche: lo stop a 152,10 € (= prezzo di carico) è probabilmente scattato → chiusura circa a pareggio, meno la commissione. Da confermare con l'utente.
+- Rotture: AMZN (tendenza piatta), WDC (+6,7%, posizione in perdita: niente mediate), BSP (tendenza negativa). Nessun segnale valido.
