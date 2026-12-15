@@ -175,3 +175,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 15/12 — controllo USA 15:55
 - Rotture: WDC (325,72 $, in portafoglio a lungo termine: niente aggiunte) e WCN (172,75 $: sotto la media 20gg −4,4%, RSI 37, gain 2R ≈ 9 $ → scartata). Tutti gli altri sotto il massimo dei primi 15 minuti (TSLA −0,4%, WM −0,3%).
 - Nessun segnale di qualità A. Nvidia 122,75 $ (sotto 125: niente mediate).
+
+### 15/12 — controllo USA 17:27 — SEGNALE IONQ (qualità A, con cautela)
+- IONQ ha rotto il massimo dei primi 15 minuti (29,53 $) alle 10:50 ET, ora 30,23 $ (+2,4% dal livello). Tendenza 20gg +14% (sopra SMA20 +10,6%), RSI 52, volume dopo la rottura +40% rispetto a metà mattina. Contro: sotto SMA50, −34% in un anno, molto volatile.
+- Piano (EURUSD 1,0755): 18 azioni, acquisto limite 30,30 $ (≈28,17 €); stop 29,25 $ (≈27,20 €, −3,5%, sotto il minimo dopo la rottura 29,32 $); +1R 31,35 $ (≈29,15 €, +3,5%): vendere 9 e stop a pareggio 30,30 $; obiettivo 2R 32,40 $ (≈30,13 €, +6,9%) sulle altre 9. Rischio ≈ 18,9 $ (≈17,6 €); guadagno a 2R su tutte ≈ 37,8 $ (≈35 €); con incasso parziale ≈ 28 $ (≈26 €).
+- Altri: WDC (portafoglio a lungo termine) e WCN (tendenza negativa, ora sotto il livello) scartati; resto sotto il massimo dei primi 15 minuti. Nvidia 121,80 $.
