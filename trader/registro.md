@@ -167,3 +167,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Rotture ancora valide: AMZN (255,08 $ > 254,25), MDT (94,24 $ > 93,25), WDC (322,36 $ > 321,78). Fallite: V, BRK-B, BSP, GPRO.
 - Tutte SCARTATE con le nuove regole: AMZN e MDT sotto la media a 20 giorni (tendenza non positiva) e guadagno a 2R sotto 25 € (circa 15 € e 20 €); MDT ancora sotto la media 50gg 95,20 $; WDC già in portafoglio a lungo termine (niente mediate).
 - Nessuna posizione swing aperta. Nvidia 127,96 $, Marvell 155,60 $, WDC 322,36 $ a lungo termine.
+
+### 15/12 — controlli Europa 9:45 e 11:27
+- 9:45: nessuna barra chiusa sopra il massimo 9:00-9:30. 11:27: rotture ancora valide su Leonardo, Rheinmetall, Deutsche Telekom, BMW, Iberdrola, Munich Re, Moncler.
+- Tutte SCARTATE con le regole dal 15/12: Rheinmetall e Munich Re costano più di 475 € per azione; Leonardo (gain 2R ≈ 24 €, volume in calo, RSI 72), BMW (≈21 €), Moncler (≈22 €, volume in calo), Iberdrola (≈14 €), Deutsche Telekom (≈11 €) sotto il minimo di +25 €.
