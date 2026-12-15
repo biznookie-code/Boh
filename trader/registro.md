@@ -171,3 +171,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 15/12 — controlli Europa 9:45 e 11:27
 - 9:45: nessuna barra chiusa sopra il massimo 9:00-9:30. 11:27: rotture ancora valide su Leonardo, Rheinmetall, Deutsche Telekom, BMW, Iberdrola, Munich Re, Moncler.
 - Tutte SCARTATE con le regole dal 15/12: Rheinmetall e Munich Re costano più di 475 € per azione; Leonardo (gain 2R ≈ 24 €, volume in calo, RSI 72), BMW (≈21 €), Moncler (≈22 €, volume in calo), Iberdrola (≈14 €), Deutsche Telekom (≈11 €) sotto il minimo di +25 €.
+
+### 15/12 — controllo USA 15:55
+- Rotture: WDC (325,72 $, in portafoglio a lungo termine: niente aggiunte) e WCN (172,75 $: sotto la media 20gg −4,4%, RSI 37, gain 2R ≈ 9 $ → scartata). Tutti gli altri sotto il massimo dei primi 15 minuti (TSLA −0,4%, WM −0,3%).
+- Nessun segnale di qualità A. Nvidia 122,75 $ (sotto 125: niente mediate).
