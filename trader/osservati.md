@@ -88,7 +88,7 @@ Azienda italiana (Milano) che compra marchi internet maturi (Evernote, WeTransfe
 Dispositivi medici (cardiologia, diabete, neuroscienze, robot chirurgico Hugo). Sede fiscale in Irlanda: dividendo circa 3% con doppia ritenuta (irlandese + 26%). Il 3/12 era a circa 92,30 $ (circa 85,40 EUR); un anno: minimo 73,75 $, massimo 104,96 $; media 50gg circa 95,20 $, media 200gg circa 88,00 $. L'utente pensa che salirà nei prossimi anni.
 Piano a lungo termine (dopo lo stipendio del 13-14/12, senza toccare la riserva di 1.000 EUR): 200-300 EUR in 2 tranche. Prima tranche se tiene 90-92 $; seconda sotto 85 $ (rivalutare se rompe 85 $ con notizie negative). Il guadagno sarebbe una plusvalenza compensabile.
 Swing: solo con rottura del massimo dei primi 15 minuti e prezzo sopra la media 50gg (circa 95,20 $) con volume; stop sotto il minimo dei primi 15 minuti; obiettivo 2R.
-**16/12: PRIMA TRANCHE FATTA** — 100 EUR a circa 93,40 $ (≈86,90 EUR, ≈1,15 azioni; prezzo esatto da confermare). Posizione a lungo termine, niente stop stretto. Seconda tranche (100-200 EUR) solo sotto 85 $ (≈79 EUR) senza notizie gravi. Attenzione allo stacco del dividendo a fine dicembre.
+**16/12: PRIMA TRANCHE FATTA** — 1,133529 azioni, acquisto medio TR 89,10 EUR (commissione inclusa; esecuzione ≈88,22 EUR, spesa ≈101 EUR). Posizione a lungo termine, niente stop stretto. Seconda tranche (100-200 EUR) solo sotto 85 $ (≈79 EUR) senza notizie gravi. Attenzione allo stacco del dividendo a fine dicembre.
 
 ## Candidati swing in tendenza dal 4/12 (scansione serale del 3/12)
 
