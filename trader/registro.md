@@ -203,3 +203,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 16/12 — budget swing di dicembre
 - Deciso dall'utente: budget swing di dicembre = **400 € totali, non di più**. Quindi una sola posizione swing alla volta, massimo circa 400 € (≈430 $). Con il minimo di +25 € all'obiettivo serve un obiettivo di almeno +6,25% circa.
+- 16/12 — Xiaomi: decisione dell'utente = tenerla a LUNGO TERMINE, non venderla ora (concentrazione ≈39% nota e accettata). Niente più proposte di riduzione; nei briefing solo aggiornamento di prezzo e notizie importanti.
