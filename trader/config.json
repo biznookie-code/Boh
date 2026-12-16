@@ -1,9 +1,9 @@
 {
-  "_note": "500 EUR on Trade Republic, converted at EUR/USD 1.093 (2026-11-23). Amounts are in USD because the tools work in dollars. Max loss 25 EUR per trade, 50 EUR per day, 2 trades per day (more aggressive profile chosen by the user on 23/11).",
-  "budget": 547,
+  "_note": "Budget swing di dicembre 2026: 400 EUR TOTALI (deciso dall'utente il 16/12), convertiti a EUR/USD 1.0755. Una posizione swing alla volta, massimo circa 400 EUR. Importi in USD perché gli strumenti lavorano in dollari. Rischio massimo 25 EUR per operazione, 50 EUR al giorno.",
+  "budget": 430,
   "cash_buffer_pct": 5,
   "max_position_pct": 95,
-  "max_order_usd": 520,
+  "max_order_usd": 420,
   "min_order_usd": 20,
   "max_loss_per_trade_usd": 27.3,
   "max_daily_loss_usd": 54.7,
@@ -28,5 +28,6 @@
     "only_grade_A": "Solo segnali di qualità A: tendenza a 20 giorni positiva, rottura netta con volume in aumento. Niente segnali moderati o rimbalzi contro tendenza.",
     "min_expected_gain_eur": 25,
     "weekly_scorecard": "Ogni venerdì riepilogo dei risultati di tutti i segnali proposti (presi e non presi)."
-  }
+  },
+  "swing_budget_december_2026_eur": 400
 }

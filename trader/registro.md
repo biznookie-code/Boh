@@ -200,3 +200,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 | Innodata | 194,48 € | −31,65% |
 | Nasdaq 100 | 102,11 € | +1,10% |
 - Totale ≈ 25.048 €, non realizzato ≈ −3.740 € (11/12: −4.080 €). Costi di carico invariati per Nvidia (≈453 €) e Marvell (≈352 €): nessuna mediata. IonQ NON acquistata. Nessuno swing aperto. Xiaomi ≈ 39% del portafoglio.
+
+### 16/12 — budget swing di dicembre
+- Deciso dall'utente: budget swing di dicembre = **400 € totali, non di più**. Quindi una sola posizione swing alla volta, massimo circa 400 € (≈430 $). Con il minimo di +25 € all'obiettivo serve un obiettivo di almeno +6,25% circa.
