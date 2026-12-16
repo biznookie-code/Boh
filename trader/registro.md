@@ -183,3 +183,20 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 16/12 — controlli Europa 9:45 e 11:27
 - 9:45: nessuna rottura (apertura debole dopo S&P −2,4%). 11:27: sopra il massimo 9:00-9:30 solo Ferrari (371,05 €) e Allianz (450,90 €), entrambe scartate: sotto la media 20gg, volume in calo, gain 2R ≈ 10 € con 1 azione. Airbus e Deutz ricadute sotto il livello.
+
+### 16/12 — portafoglio (screenshot TR, "dall'acquisto")
+| Titolo | Valore | P/L |
+|---|---|---|
+| Xiaomi | 9.821,74 € | −26,27% |
+| MSCI World EUR | 7.223,95 € | +4,22% |
+| Core MSCI World USD | 2.435,06 € | −0,82% |
+| Western Digital | 1.431,75 € | −5,66% |
+| EM IMI | 1.074,12 € | −4,86% |
+| World Small Cap | 851,85 € | −1,75% |
+| Uranium & Nuclear | 668,59 € | −26,93% |
+| World Health Care | 531,99 € | +15,15% |
+| Nvidia | 358,63 € | −20,83% |
+| Marvell | 354,11 € | +0,64% |
+| Innodata | 194,48 € | −31,65% |
+| Nasdaq 100 | 102,11 € | +1,10% |
+- Totale ≈ 25.048 €, non realizzato ≈ −3.740 € (11/12: −4.080 €). Costi di carico invariati per Nvidia (≈453 €) e Marvell (≈352 €): nessuna mediata. IonQ NON acquistata. Nessuno swing aperto. Xiaomi ≈ 39% del portafoglio.
