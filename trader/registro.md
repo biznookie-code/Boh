@@ -214,3 +214,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - ANF ha rotto il massimo dei primi 15 minuti (177,44 $) alle 10:00 ET, ora 182,15 $ (+2,65%). Tendenza forte: sopra SMA20 (+5,6%) e SMA50 (+12,5%), +31% in 3 mesi, −4,8% dal massimo annuale (≈191 $), RSI 59; volume dopo la rottura in aumento. Notizia: rilancio del marchio Ruehl.
 - Piano (EURUSD 1,0678): 2 azioni, acquisto limite 182,20 $ (≈170,63 €; ≈341 € totali); stop 174,20 $ (≈163,14 €, −4,4%, sotto il minimo dei primi 15 minuti); +1R 190,15 $ (≈178,08 €, +4,4%): vendere 1 azione e stop a pareggio sull'altra; 2R 198,10 $ (≈185,52 €, +8,7%). Rischio ≈15,9 $ (≈14,9 €); 2R su tutte ≈31,8 $ (≈29,8 €); con incasso parziale ≈23,9 $ (≈22,3 €).
 - Altre rotture scartate per guadagno potenziale <25 € con budget 400 € (MAR, V, RSG, WM, BRK-B, ECL, GILD) o tendenza negativa (WCN); AAPL, ELF, MDT, CSX ricadute sotto il livello.
+
+### 16/12 sera — MEDIATA NVIDIA (decisione dell'utente)
+- L'utente ha comprato altri **150 EUR di Nvidia** (a circa 123 $ ≈ 116 EUR, ≈1,3 azioni; dati esatti da confermare con screenshot TR). Totale stimato ≈4,4 azioni, costo ≈604 EUR, prezzo medio ≈136 EUR (prima ≈144 EUR); pareggio a circa +17-18% da qui.
+- Era contro la regola concordata (chiusura 2 giorni sopra 130 $). Da ora: NESSUN altro acquisto su Nvidia (posizione ≈600 EUR, tetto raggiunto); tenerla a lungo termine.
