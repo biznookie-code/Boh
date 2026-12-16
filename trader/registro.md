@@ -209,3 +209,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Unica rottura: WCN (169,86 $), scartata (tendenza 20gg negativa, gain minimo). Tutti gli altri sotto il massimo dei primi 15 minuti; mercato debole (AMZN, AAPL, TSLA, MRVL sotto i minimi del range). Nessun segnale.
 - 16/12 ~16:00 — **ACQUISTO a lungo termine: Medtronic (MDT), 100 EUR** a circa 93,40 $ (≈86,90 EUR, ≈1,15 azioni), prima tranche del piano del 3/12. Commissione 1 EUR. Prezzo esatto da confermare. Seconda tranche solo sotto 85 $.
 - 16/12 — Medtronic confermata da screenshot TR: **1,133529 azioni, acquisto medio 89,10 EUR** (commissione inclusa; spesa ≈101 EUR). Valore alle 16:47: 99,84 EUR.
+
+### 16/12 — controllo USA 17:27 — SEGNALE ANF (qualità A)
+- ANF ha rotto il massimo dei primi 15 minuti (177,44 $) alle 10:00 ET, ora 182,15 $ (+2,65%). Tendenza forte: sopra SMA20 (+5,6%) e SMA50 (+12,5%), +31% in 3 mesi, −4,8% dal massimo annuale (≈191 $), RSI 59; volume dopo la rottura in aumento. Notizia: rilancio del marchio Ruehl.
+- Piano (EURUSD 1,0678): 2 azioni, acquisto limite 182,20 $ (≈170,63 €; ≈341 € totali); stop 174,20 $ (≈163,14 €, −4,4%, sotto il minimo dei primi 15 minuti); +1R 190,15 $ (≈178,08 €, +4,4%): vendere 1 azione e stop a pareggio sull'altra; 2R 198,10 $ (≈185,52 €, +8,7%). Rischio ≈15,9 $ (≈14,9 €); 2R su tutte ≈31,8 $ (≈29,8 €); con incasso parziale ≈23,9 $ (≈22,3 €).
+- Altre rotture scartate per guadagno potenziale <25 € con budget 400 € (MAR, V, RSG, WM, BRK-B, ECL, GILD) o tendenza negativa (WCN); AAPL, ELF, MDT, CSX ricadute sotto il livello.
