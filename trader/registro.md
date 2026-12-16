@@ -207,3 +207,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 16/12 — controllo USA 15:55
 - Unica rottura: WCN (169,86 $), scartata (tendenza 20gg negativa, gain minimo). Tutti gli altri sotto il massimo dei primi 15 minuti; mercato debole (AMZN, AAPL, TSLA, MRVL sotto i minimi del range). Nessun segnale.
+- 16/12 ~16:00 — **ACQUISTO a lungo termine: Medtronic (MDT), 100 EUR** a circa 93,40 $ (≈86,90 EUR, ≈1,15 azioni), prima tranche del piano del 3/12. Commissione 1 EUR. Prezzo esatto da confermare. Seconda tranche solo sotto 85 $.
