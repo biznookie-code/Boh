@@ -180,3 +180,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - IONQ ha rotto il massimo dei primi 15 minuti (29,53 $) alle 10:50 ET, ora 30,23 $ (+2,4% dal livello). Tendenza 20gg +14% (sopra SMA20 +10,6%), RSI 52, volume dopo la rottura +40% rispetto a metà mattina. Contro: sotto SMA50, −34% in un anno, molto volatile.
 - Piano (EURUSD 1,0755): 18 azioni, acquisto limite 30,30 $ (≈28,17 €); stop 29,25 $ (≈27,20 €, −3,5%, sotto il minimo dopo la rottura 29,32 $); +1R 31,35 $ (≈29,15 €, +3,5%): vendere 9 e stop a pareggio 30,30 $; obiettivo 2R 32,40 $ (≈30,13 €, +6,9%) sulle altre 9. Rischio ≈ 18,9 $ (≈17,6 €); guadagno a 2R su tutte ≈ 37,8 $ (≈35 €); con incasso parziale ≈ 28 $ (≈26 €).
 - Altri: WDC (portafoglio a lungo termine) e WCN (tendenza negativa, ora sotto il livello) scartati; resto sotto il massimo dei primi 15 minuti. Nvidia 121,80 $.
+
+### 16/12 — controlli Europa 9:45 e 11:27
+- 9:45: nessuna rottura (apertura debole dopo S&P −2,4%). 11:27: sopra il massimo 9:00-9:30 solo Ferrari (371,05 €) e Allianz (450,90 €), entrambe scartate: sotto la media 20gg, volume in calo, gain 2R ≈ 10 € con 1 azione. Airbus e Deutz ricadute sotto il livello.
