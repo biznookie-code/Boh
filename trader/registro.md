@@ -256,3 +256,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 17/12 sera — NUOVE REGOLE (richiesta dell'utente: profilo più aggressivo)
 - Rischio massimo per operazione: **40 EUR** (prima 25). Limite giornaliero invariato a 50 EUR (da confermare con l'utente).
 - **Trailing stop**: swing → metà a +1R, il resto con stop che sale (distanza 1R, mai sotto pareggio). Lungo termine in guadagno → trailing 10% su metà posizione: WDC (stop iniziale ≈338 $, pareggio), MRVL (≈155 $, sopra il pareggio ≈151,5 $), NVDA solo quando supera il pareggio ≈143 $.
+- 17/12 sera — **Decisione dell'utente: nessun altro acquisto fino al 31/12.** I controlli si concentrano su vendite, obiettivi e trailing stop (WDC, MRVL, NVDA); segnali di acquisto solo come informazione per gennaio.

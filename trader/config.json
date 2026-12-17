@@ -34,5 +34,7 @@
   "swing_budget_december_2026_remaining_eur": 0,
   "swing_budget_note": "17/12: l'utente ha usato il budget swing di dicembre (400 EUR) per comprare Nvidia (150+250 EUR). Budget swing di dicembre ESAURITO: segnalare comunque i segnali validi con nota 'budget esaurito, decide l'utente'.",
   "max_loss_per_trade_eur": 40,
-  "risk_change_2026_12_17": "Rischio massimo per operazione alzato da 25 a 40 EUR su richiesta dell'utente (17/12). Limite giornaliero invariato a 50 EUR finché l'utente non decide diversamente."
+  "risk_change_2026_12_17": "Rischio massimo per operazione alzato da 25 a 40 EUR su richiesta dell'utente (17/12). Limite giornaliero invariato a 50 EUR finché l'utente non decide diversamente.",
+  "no_new_purchases_until": "2026-12-31",
+  "no_new_purchases_note": "Decisione dell'utente del 17/12: NESSUN altro acquisto a dicembre (né swing né lungo termine, Medtronic seconda tranche inclusa). I controlli si concentrano sulle uscite (obiettivi, trailing stop, plusvalenze); eventuali segnali di acquisto solo in una riga come informazione per gennaio, senza piano completo."
 }
