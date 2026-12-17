@@ -257,3 +257,9 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Rischio massimo per operazione: **40 EUR** (prima 25). Limite giornaliero invariato a 50 EUR (da confermare con l'utente).
 - **Trailing stop**: swing → metà a +1R, il resto con stop che sale (distanza 1R, mai sotto pareggio). Lungo termine in guadagno → trailing 10% su metà posizione: WDC (stop iniziale ≈338 $, pareggio), MRVL (≈155 $, sopra il pareggio ≈151,5 $), NVDA solo quando supera il pareggio ≈143 $.
 - 17/12 sera — **Decisione dell'utente: nessun altro acquisto fino al 31/12.** I controlli si concentrano su vendite, obiettivi e trailing stop (WDC, MRVL, NVDA); segnali di acquisto solo come informazione per gennaio.
+
+### 17/12 22:35 — Micron trimestrale Q1 FY27 (dopo chiusura)
+- Ricavi 63,61 mld $ (guidance 61,5±1,5) — EPS non-GAAP 39,93 $ (guidance 38,15±1) — margine lordo 87%.
+- Guidance Q2: ricavi 68,0±1,5 mld $, EPS 43,50±1, margine ~87%. Buyback +36 mld $.
+- Dopo-borsa: MU 859,81 → ~820 (−4,6%); WDC 380,03 → ~373,8 (−1,6%); MRVL 176,69 → ~173 (−2,1%); NVDA invariata ~137,8.
+- Lettura: risultati e guidance sopra attese, calo da "aspettative altissime" dopo +15% in 2 giorni. Tesi memorie intatta. Domani: verificare apertura WDC/MRVL vs trailing stop (WDC ~338 $, MRVL ~155 $).
