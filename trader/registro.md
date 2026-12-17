@@ -247,3 +247,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Rotture: MAR, AMZN, WM, BRK-B, ELF, TSLA, MDT, NVDA, MRVL. Nessun segnale swing di qualità A (sotto SMA20 o gain 2R < 25 €; NVDA/MRVL già in portafoglio). MRNA sotto il massimo dei primi 15 minuti (262 $), ora ≈250 $. ANF 179,87 $ sotto il massimo di ieri.
 - 17/12 ~16:00 — **L'utente ha comprato altri 250 EUR di Nvidia** a circa 134,4 $ (≈126-127 EUR TR, ≈2 azioni). Posizione stimata: ≈6,4 azioni, costo ≈855 EUR, prezzo medio ≈134 EUR; valore ≈805 EUR (≈ −6%). Dati esatti da confermare. NOTA per i controlli: Nvidia ora ≈3,3% del portafoglio; chip/IA totali (NVDA+WDC+MRVL+INOD) ≈3.000 EUR. Un guadagno futuro su Nvidia è plusvalenza compensabile.
 - 17/12 — Confermato dall'utente: i 400 EUR su Nvidia (16-17/12) vengono dal **budget swing di dicembre, che ora è esaurito**. Nvidia trattata come "posizione da plusvalenza": vendere metà a circa 155 $, il resto a circa 170 $; rivalutare se chiude sotto 118 $ (minimo recente).
+
+### 17/12 — controllo USA 17:27
+- Rialzo generale: quasi tutti sopra il massimo dei primi 15 minuti. Nuovi candidati dopo le 15:55: ANF 184,16 $ (sopra 182,01 e il massimo di ieri 183,40; tendenza forte) ma gain 2R con budget 400 € ≈ 22 € < 25 → scartata; MRNA 274,26 $ (+4,7% oltre il livello 262 $: ingresso tardivo, molto volatile) → scartata. Budget swing comunque esaurito.
+- Posizioni: WDC 376,18 $ (sopra l'obiettivo 372 $: vendere metà), MRVL 172,52 $ (obiettivo 175 $ vicino), NVDA 135,35 $. Conti Micron stasera.
