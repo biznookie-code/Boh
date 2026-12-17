@@ -218,3 +218,21 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 16/12 sera — MEDIATA NVIDIA (decisione dell'utente)
 - L'utente ha comprato altri **150 EUR di Nvidia** (a circa 123 $ ≈ 116 EUR, ≈1,3 azioni; dati esatti da confermare con screenshot TR). Totale stimato ≈4,4 azioni, costo ≈604 EUR, prezzo medio ≈136 EUR (prima ≈144 EUR); pareggio a circa +17-18% da qui.
 - Era contro la regola concordata (chiusura 2 giorni sopra 130 $). Da ora: NESSUN altro acquisto su Nvidia (posizione ≈600 EUR, tetto raggiunto); tenerla a lungo termine.
+
+### 17/12 — portafoglio (screenshot TR, "dall'acquisto")
+| Titolo | Valore | P/L | Costo stimato |
+|---|---|---|---|
+| Xiaomi | 9.799,75 € | −26,44% | ≈13.322 € |
+| MSCI World EUR | 7.308,69 € | +5,35% | ≈6.938 € |
+| Core MSCI World USD | 2.625,16 € | +0,39% | ≈2.615 € |
+| Western Digital | 1.562,06 € | +2,93% | ≈1.518 € |
+| EM IMI | 1.122,17 € | −3,18% | ≈1.159 € |
+| World Small Cap | 888,13 € | −0,99% | ≈897 € |
+| Uranium & Nuclear | 666,16 € | −27,20% | ≈915 € |
+| World Health Care | 545,05 € | +15,48% | ≈472 € |
+| Nvidia | 530,17 € | −12,22% | ≈604 € (mediata confermata) |
+| Marvell | 370,58 € | +5,32% | ≈352 € |
+| Innodata | 200,90 € | −29,39% | ≈285 € |
+| Nasdaq 100 | 145,71 € | +3,34% | ≈141 € |
+| Medtronic | 100,73 € | −0,27% | ≈101 € |
+- Totale ≈ 25.865 €, non realizzato ≈ −3.450 € (16/12: −3.740 €). Piano di accumulo del 16/12 eseguito (≈ +270 € su Core World, EM, Small Cap, Health Care, Nasdaq 100). Nvidia: pareggio a circa +14% da qui.
