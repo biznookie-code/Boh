@@ -251,3 +251,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 17/12 — controllo USA 17:27
 - Rialzo generale: quasi tutti sopra il massimo dei primi 15 minuti. Nuovi candidati dopo le 15:55: ANF 184,16 $ (sopra 182,01 e il massimo di ieri 183,40; tendenza forte) ma gain 2R con budget 400 € ≈ 22 € < 25 → scartata; MRNA 274,26 $ (+4,7% oltre il livello 262 $: ingresso tardivo, molto volatile) → scartata. Budget swing comunque esaurito.
 - Posizioni: WDC 376,18 $ (sopra l'obiettivo 372 $: vendere metà), MRVL 172,52 $ (obiettivo 175 $ vicino), NVDA 135,35 $. Conti Micron stasera.
+- 17/12 sera — Decisione dell'utente: NON vende WDC né MRVL prima dei conti Micron (si aspetta risultati positivi). Proposta: ordini limite di vendita su metà WDC a circa 395 $ e Marvell a 175 $, per incassare un eventuale picco domani; se WDC apre sotto 350 $, il guadagno è sparito e si rivaluta.
