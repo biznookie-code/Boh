@@ -236,3 +236,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 | Nasdaq 100 | 145,71 € | +3,34% | ≈141 € |
 | Medtronic | 100,73 € | −0,27% | ≈101 € |
 - Totale ≈ 25.865 €, non realizzato ≈ −3.450 € (16/12: −3.740 €). Piano di accumulo del 16/12 eseguito (≈ +270 € su Core World, EM, Small Cap, Health Care, Nasdaq 100). Nvidia: pareggio a circa +14% da qui.
+- 17/12 — Obiettivo confermato dall'utente: usare anche le plusvalenze di WDC e Marvell per compensare le minusvalenze. Livelli proposti per incassare: WDC metà a circa 372 $ (+10% dal pareggio ≈338 $), resto verso 540 $; Marvell tutto a circa 175 $ (+15-18%). ETF Uranio (−27%, costo ≈915 €): opzioni = tenere, oppure scambio fiscale con Cameco (CCJ) per trasformare il futuro recupero in plusvalenze compensabili. In attesa di decisione.
