@@ -5,7 +5,7 @@
   "max_position_pct": 95,
   "max_order_usd": 420,
   "min_order_usd": 20,
-  "max_loss_per_trade_usd": 27.3,
+  "max_loss_per_trade_usd": 42.8,
   "max_daily_loss_usd": 54.7,
   "max_trades_per_day": 2,
   "max_orders_per_day": 6,
@@ -27,9 +27,12 @@
     "partial_take_profit": "A +1R vendere metà posizione e spostare lo stop a pareggio sulla metà restante; il resto all'obiettivo 2R.",
     "only_grade_A": "Solo segnali di qualità A: tendenza a 20 giorni positiva, rottura netta con volume in aumento. Niente segnali moderati o rimbalzi contro tendenza.",
     "min_expected_gain_eur": 25,
-    "weekly_scorecard": "Ogni venerdì riepilogo dei risultati di tutti i segnali proposti (presi e non presi)."
+    "weekly_scorecard": "Ogni venerdì riepilogo dei risultati di tutti i segnali proposti (presi e non presi).",
+    "trailing_stop_from_2026_12_17": "Swing: a +1R vendere metà e mettere la metà restante con trailing stop (distanza = 1R, mai sotto il pareggio) invece della vendita limite fissa a 2R. Posizioni a lungo termine in guadagno (WDC, MRVL; NVDA solo sopra il pareggio ≈143 $): trailing stop del 10% su metà posizione. Se Trade Republic non offre il trailing stop, lo si simula: ogni controllo indica il nuovo livello di stop da impostare (solo verso l'alto)."
   },
   "swing_budget_december_2026_eur": 400,
   "swing_budget_december_2026_remaining_eur": 0,
-  "swing_budget_note": "17/12: l'utente ha usato il budget swing di dicembre (400 EUR) per comprare Nvidia (150+250 EUR). Budget swing di dicembre ESAURITO: segnalare comunque i segnali validi con nota 'budget esaurito, decide l'utente'."
+  "swing_budget_note": "17/12: l'utente ha usato il budget swing di dicembre (400 EUR) per comprare Nvidia (150+250 EUR). Budget swing di dicembre ESAURITO: segnalare comunque i segnali validi con nota 'budget esaurito, decide l'utente'.",
+  "max_loss_per_trade_eur": 40,
+  "risk_change_2026_12_17": "Rischio massimo per operazione alzato da 25 a 40 EUR su richiesta dell'utente (17/12). Limite giornaliero invariato a 50 EUR finché l'utente non decide diversamente."
 }
