@@ -240,3 +240,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 17/12 — controlli Europa 9:45 e 11:27
 - Nessun segnale. 11:27: sopra il livello Enel, Iberdrola (in tendenza ma gain 2R ≈ 7 €, volume in calo), UniCredit, Eni, ASML, Infineon, STMicro (rimbalzi dei chip contro tendenza, esclusi).
+
+### 17/12 — controllo USA 15:55
+- **WDC 373,47 $ (+7,4%): raggiunto il primo obiettivo per incassare (≈372 $).** Proposta: vendere METÀ (≈2,4 azioni su ≈4,8) a ≈349 € (TR) → plusvalenza ≈ +75-78 € (prezzo di carico ≈316,8 €/az. ≈338 $). Motivo in più: conti Micron stasera (rischio in entrambe le direzioni).
+- MRVL 169,26 $ (+6,4%): vicina all'obiettivo 175 $. NVDA 134,44 $ (+9%): posizione ≈ −8%, sopra 130 $ (niente altri acquisti, tetto raggiunto).
+- Rotture: MAR, AMZN, WM, BRK-B, ELF, TSLA, MDT, NVDA, MRVL. Nessun segnale swing di qualità A (sotto SMA20 o gain 2R < 25 €; NVDA/MRVL già in portafoglio). MRNA sotto il massimo dei primi 15 minuti (262 $), ora ≈250 $. ANF 179,87 $ sotto il massimo di ieri.
