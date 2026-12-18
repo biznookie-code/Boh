@@ -294,3 +294,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Progresso verso l'obiettivo di 1.770 EUR: invariato. Il totale preciso dipende dai dati ancora mancanti su Travelers (prezzo di vendita) e Gilead (prezzo dello stop).
 - Lezione: lo stop di IONQ (−3,5%) era troppo stretto per un titolo che si muove del 5-10% al giorno; con il rischio a 40 EUR e lo stop sotto il minimo dei primi 15 minuti (≈ 28,9 $) il trade sarebbe sopravvissuto. Per i titoli molto volatili: stop più largo, meno azioni.
 - Occasione persa: WDC a 372-380 $ (17/12) non incassata; oggi 357 $ (≈ −50 EUR di plusvalenza potenziale su metà posizione).
+
+### 18/12 sera — Analisi del portafoglio (stima dai prezzi attuali, base screenshot 17/12 + Nvidia 250 €)
+- Totale stimato ≈ 26.600 €, non realizzato ≈ −2.900 € (17/12: −3.450; 11/12: −4.080).
+- Pesi: Xiaomi ≈37% (≈ −3.440 €, −26%); ETF ≈48% (≈ +5-7%); chip/IA (NVDA, WDC, MRVL, INOD) ≈12%; ETF Uranio ≈2,6% (≈ −230 €, WNUC 34,70 €); MDT ≈0,4%.
+- Posizioni da plusvalenza: WDC 365 $ (≈ +124 €), MRVL 175,2 $ (≈ +58 €, OBIETTIVO 175 $ RAGGIUNTO), NVDA 141,2 $ (≈ −1%, pareggio 143 $). Potenziale realizzabile ≈ +180 € (≈10% dell'obiettivo 1.770 €).
