@@ -269,3 +269,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Pre-mercato: WDC ~372 $, MRVL ~172,5 $, NVDA ~135 $.
 - Xiaomi 24,20 HKD (+0,2%) ≈ 2,88 € (EURHKD 8,4007). RSI 31.
 - Candidati EU (solo informativi, nessun acquisto fino al 31/12): STM, Enel, UniCredit, ASML; Leonardo ipercomprato (RSI 77).
+
+### 18/12 09:45 — Controllo EU
+- 26 titoli (DAX, FTSE MIB, CAC): nessuna rottura del massimo 9:00-9:30. Mercato piatto (±0,8%). Nessun segnale.
