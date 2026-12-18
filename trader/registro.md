@@ -263,3 +263,9 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Guidance Q2: ricavi 68,0±1,5 mld $, EPS 43,50±1, margine ~87%. Buyback +36 mld $.
 - Dopo-borsa: MU 859,81 → ~820 (−4,6%); WDC 380,03 → ~373,8 (−1,6%); MRVL 176,69 → ~173 (−2,1%); NVDA invariata ~137,8.
 - Lettura: risultati e guidance sopra attese, calo da "aspettative altissime" dopo +15% in 2 giorni. Tesi memorie intatta. Domani: verificare apertura WDC/MRVL vs trailing stop (WDC ~338 $, MRVL ~155 $).
+
+### 18/12 08:24 — Briefing
+- Ieri: S&P 500 +3,2% (7.196), Nasdaq +4,1%. NVDA +11,8%, MRVL +11,0%, WDC +9,3%, MU +7,2%. Futures stamattina: ES −0,15%, NQ −0,3% (Micron −6,6% pre-mercato a ~803 $). BOJ alza i tassi al massimo da 31 anni. Oggi scadenza trimestrale delle opzioni (terzo venerdì) → possibile volatilità.
+- Pre-mercato: WDC ~372 $, MRVL ~172,5 $, NVDA ~135 $.
+- Xiaomi 24,20 HKD (+0,2%) ≈ 2,88 € (EURHKD 8,4007). RSI 31.
+- Candidati EU (solo informativi, nessun acquisto fino al 31/12): STM, Enel, UniCredit, ASML; Leonardo ipercomprato (RSI 77).
