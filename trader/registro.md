@@ -279,3 +279,18 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 18/12 15:55 — Controllo USA
 - Rotture del massimo dei primi 15 minuti: V 428,29, RSG 242,27, BRK-B 571,10, ZTS 79,89, ELF 112,64, TSLA 391,29, CSX 47,62. Tutte scartate: guadagno a 2R < 25 EUR (V, RSG, ZTS, ELF, CSX), prezzo > 430 $ (BRK-B), TSLA tornata sotto l'ingresso con RSI 41, volume basso e notizia negativa (incidente Cybercab, servizio sospeso). Scansione della watchlist interrotta per tempo. Nessun segnale.
 - Posizioni: WDC 362 $ (−4,7%, massimo del mese 383,55 → trailing 10% a 345,2 $, sopra il pareggio 338 $); MRVL 172,6 $ (massimo 176,92 → trailing 159,2 $); NVDA 134,8 $ (sotto il pareggio 143 $, niente trailing); MU 778 $ (−9,5%).
+
+### 18/12 17:27 — Controllo USA
+- Rotture dopo le 15:55: TTWO, MAR, AMZN, AAPL, GILD, WM (238,54, sotto il livello chiave 247,40), WCN, ANF, BSP (41,42, sotto 48), MDT (93,68, sotto 95,20), ECL (300,62, sotto 317), IONQ, INOD. Tutte scartate: guadagno a 2R < 25 EUR, oppure IONQ (35,14 $, appena sopra 35,02, volume crollato dopo le 10:10, slancio esaurito) e INOD (posizione in perdita: sarebbe una mediata). Nessun segnale.
+- Posizioni: WDC 357,3 $ (trailing 10% su metà 345,2 $, invariato); MRVL 172,5 $ (trailing 159,2 $); NVDA 137,3 $ (sotto il pareggio ≈143 $, niente trailing).
+
+### PAGELLA SETTIMANALE 14–18/12 (prima settimana con le regole del 14/12)
+| Segnale | Piano | Esito simulato | Risultato |
+|---|---|---|---|
+| IONQ 15/12 (non preso) | 18 az. @30,30 $, stop 29,25, +1R 31,35, 2R 32,40 | Riempito 15/12; massimo 30,41 $; il 16/12 alle 10:00 ET scende a 29,30 e alle 11:00 a 28,88 → **stop** prima del rally del 17-18/12 (oggi 35 $) | **−1R ≈ −17,6 EUR** |
+| ANF 16/12 (non preso) | 2 az. @182,20 $, stop 174,20, +1R 190,15, 2R 198,10 | Riempito; massimo 184,94 $, minimo 178,01 $: né stop né +1R. Ancora aperto a 181,96 $ | **≈ −0,5 EUR** (aperto) |
+- Totale simulato della settimana: ≈ −18 EUR (nessuno dei due preso → nessun effetto reale).
+- Operazioni reali della settimana: acquisti Medtronic (100 €), Nvidia (150 € + 250 €), piano di accumulo ETF. Nessuna vendita → **plusvalenze realizzate questa settimana: 0 EUR**.
+- Progresso verso l'obiettivo di 1.770 EUR: invariato. Il totale preciso dipende dai dati ancora mancanti su Travelers (prezzo di vendita) e Gilead (prezzo dello stop).
+- Lezione: lo stop di IONQ (−3,5%) era troppo stretto per un titolo che si muove del 5-10% al giorno; con il rischio a 40 EUR e lo stop sotto il minimo dei primi 15 minuti (≈ 28,9 $) il trade sarebbe sopravvissuto. Per i titoli molto volatili: stop più largo, meno azioni.
+- Occasione persa: WDC a 372-380 $ (17/12) non incassata; oggi 357 $ (≈ −50 EUR di plusvalenza potenziale su metà posizione).
