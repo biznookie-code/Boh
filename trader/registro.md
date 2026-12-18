@@ -275,3 +275,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 18/12 11:27 — Controllo EU
 - Rotture del massimo 9:00-9:30 su IBE, DTE, UCG, IFX, G, ISP, ENI, SAP, TTE: tutte scartate (volume in calo dopo la prima mezz'ora, guadagno a 2R tra 7 e 16 EUR < 25 EUR; ISP/ENI/SAP/TTE sotto SMA20). Stellantis −5,3%. Nessun segnale.
+
+### 18/12 15:55 — Controllo USA
+- Rotture del massimo dei primi 15 minuti: V 428,29, RSG 242,27, BRK-B 571,10, ZTS 79,89, ELF 112,64, TSLA 391,29, CSX 47,62. Tutte scartate: guadagno a 2R < 25 EUR (V, RSG, ZTS, ELF, CSX), prezzo > 430 $ (BRK-B), TSLA tornata sotto l'ingresso con RSI 41, volume basso e notizia negativa (incidente Cybercab, servizio sospeso). Scansione della watchlist interrotta per tempo. Nessun segnale.
+- Posizioni: WDC 362 $ (−4,7%, massimo del mese 383,55 → trailing 10% a 345,2 $, sopra il pareggio 338 $); MRVL 172,6 $ (massimo 176,92 → trailing 159,2 $); NVDA 134,8 $ (sotto il pareggio 143 $, niente trailing); MU 778 $ (−9,5%).
