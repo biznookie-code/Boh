@@ -272,3 +272,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 18/12 09:45 — Controllo EU
 - 26 titoli (DAX, FTSE MIB, CAC): nessuna rottura del massimo 9:00-9:30. Mercato piatto (±0,8%). Nessun segnale.
+
+### 18/12 11:27 — Controllo EU
+- Rotture del massimo 9:00-9:30 su IBE, DTE, UCG, IFX, G, ISP, ENI, SAP, TTE: tutte scartate (volume in calo dopo la prima mezz'ora, guadagno a 2R tra 7 e 16 EUR < 25 EUR; ISP/ENI/SAP/TTE sotto SMA20). Stellantis −5,3%. Nessun segnale.
