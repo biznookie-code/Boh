@@ -299,3 +299,9 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Totale stimato ≈ 26.600 €, non realizzato ≈ −2.900 € (17/12: −3.450; 11/12: −4.080).
 - Pesi: Xiaomi ≈37% (≈ −3.440 €, −26%); ETF ≈48% (≈ +5-7%); chip/IA (NVDA, WDC, MRVL, INOD) ≈12%; ETF Uranio ≈2,6% (≈ −230 €, WNUC 34,70 €); MDT ≈0,4%.
 - Posizioni da plusvalenza: WDC 365 $ (≈ +124 €), MRVL 175,2 $ (≈ +58 €, OBIETTIVO 175 $ RAGGIUNTO), NVDA 141,2 $ (≈ −1%, pareggio 143 $). Potenziale realizzabile ≈ +180 € (≈10% dell'obiettivo 1.770 €).
+
+### 21/12 08:24 — Briefing
+- Venerdì: S&P 500 7.301 (+1,5%), Nasdaq 24.888 (+1,9%); settimana positiva. NVDA 141,22 (+2,5%), MRVL 175,20 (−0,8%, all'obiettivo 175 $), WDC 365,10 (−3,9%), MU 806 (−6,2%), INOD 33,18 (+6,7%). Futures: ES +0,3%, NQ +0,6%. Notizie: nuove restrizioni USA all'export di chip; outlook NAND debole di Sandisk.
+- Xiaomi 24,68 HKD (+1,9%) ≈ 2,95 € (EURHKD 8,364): esattamente sul livello di riferimento 2,95 €.
+- Trailing stop invariati: WDC 345,2 $, MRVL 159,2 $; NVDA sotto il pareggio (143 $).
+- Candidati EU (solo informativi): Deutsche Telekom, Iberdrola, Leonardo, UniCredit, STM, Infineon.
