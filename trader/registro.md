@@ -311,3 +311,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 21/12 11:27 — Controllo EU
 - Rotture: Deutz (10:55, 9,135 €, volume in aumento, ma guadagno a 2R 22,8 EUR < 25), Leonardo (+1,4%, 17,9 EUR), UniCredit, Intesa, ENI, DBK, TTE, Generali, Enel e altri (guadagno 2R 4-10 EUR). Nessun segnale.
+
+### 21/12 15:55 — Controllo USA
+- Rotture: TTWO (213,61 $, ma sotto SMA20 −4,9%, RSI 34 = rimbalzo contro tendenza; volume in calo dopo i primi 10 minuti) e ZTS (80,93 $, guadagno 2R ≈ 8 EUR). Scartate. Tutti gli altri sotto il massimo dei primi 15 minuti. Scansione watchlist: 0 risultati. Nessun segnale.
+- Posizioni: NVDA massimo 145,93 $ (sopra il pareggio 143 $ per la prima volta), ora 141,3 $; trailing 10% non ancora attivo (servirebbe un massimo ≥ 159 $ per avere lo stop sopra il pareggio). MRVL 171,9 $ (massimo oggi 175,68; trailing 159,2 $). WDC 362,4 $ (trailing 345,2 $).
