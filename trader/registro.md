@@ -308,3 +308,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 21/12 09:45 — Controllo EU
 - 30 titoli: nessuna barra chiusa sopra il massimo 9:00-9:30 (dati Yahoo fino alle ~9:30). ENI e Leonardo appena sopra (+0,1%), senza conferma. Nessun segnale.
+
+### 21/12 11:27 — Controllo EU
+- Rotture: Deutz (10:55, 9,135 €, volume in aumento, ma guadagno a 2R 22,8 EUR < 25), Leonardo (+1,4%, 17,9 EUR), UniCredit, Intesa, ENI, DBK, TTE, Generali, Enel e altri (guadagno 2R 4-10 EUR). Nessun segnale.
