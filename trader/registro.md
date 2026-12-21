@@ -315,3 +315,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 21/12 15:55 — Controllo USA
 - Rotture: TTWO (213,61 $, ma sotto SMA20 −4,9%, RSI 34 = rimbalzo contro tendenza; volume in calo dopo i primi 10 minuti) e ZTS (80,93 $, guadagno 2R ≈ 8 EUR). Scartate. Tutti gli altri sotto il massimo dei primi 15 minuti. Scansione watchlist: 0 risultati. Nessun segnale.
 - Posizioni: NVDA massimo 145,93 $ (sopra il pareggio 143 $ per la prima volta), ora 141,3 $; trailing 10% non ancora attivo (servirebbe un massimo ≥ 159 $ per avere lo stop sopra il pareggio). MRVL 171,9 $ (massimo oggi 175,68; trailing 159,2 $). WDC 362,4 $ (trailing 345,2 $).
+
+### 21/12 17:27 — Controllo USA
+- Rotture dopo le 15:55: MAR 404,96, AAPL 341,49, V 431,65 (sotto 436,50), GILD 155,92, WM 236,13 (sotto 247,40), WCN 169,26, BRK-B 577,65 (> 430 $). Tutte con guadagno a 2R tra 8 e 14 EUR (< 25) o prezzo oltre il limite. Nessun segnale.
+- Posizioni: NVDA 141,4 $, MRVL 170,9 $ (trailing 159,2 $), WDC 359,5 $ (trailing 345,2 $), INOD 32,8 $.
