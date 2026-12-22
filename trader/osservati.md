@@ -104,3 +104,9 @@ Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello ind
 - Swing: SOLO rottura del massimo annuale sopra 317 $ con volume → ingresso ~317 $, stop 300 $, obiettivo 351 $ (2R), ~1,5 azioni (~440 €, rischio ~24 €).
 - Lungo termine: alternativa a Berkshire B, acquisto su ritorno verso la SMA50 (~298 $). Azione singola: le plusvalenze compensano le minusvalenze.
 - Attenzione allo stacco del dividendo (TR cancella ordini limite e stop).
+
+## HOOD – Robinhood Markets (Nasdaq, ISIN US7707001027), aggiunta il 22/12
+- Broker USA (azioni, opzioni, cripto, scommesse su eventi). Molto volatile (oscillazioni del 5-10% in pochi giorni).
+- 22/12: 75,31 $ (~70,3 €); massimo a 52 settimane 126,74 $, minimo 61,26 $ (−40% dal massimo, −37% in un anno). SMA20 ≈70 $ (+7,5%), SMA50 ≈80 $ (−5,7%); SMA50 < SMA200 (tendenza di fondo negativa); RSI 50. Rimbalzo dal minimo di ~62 $ (+21% in un mese).
+- Q3 2026: ricavi 1,42 mld $ (+12%), utile per azione 0,51 $ (−16%); cripto −55%, interessi −9%, scommesse su eventi ×6, opzioni +31%. Cantor: obiettivo 105 $ (da 120). Rischio regolamentare sulle scommesse su eventi.
+- Piano (da gennaio): swing SOLO su chiusura sopra la SMA50 (~80 $) con volume alto; stop largo (sotto il minimo dei primi 15 minuti o ~5-7%), poche azioni (lezione IonQ). Rimbalzo fallito sotto 67 $. Niente ingressi nei 2 giorni prima della trimestrale (metà febbraio circa). Azione singola: le plusvalenze compensano le minusvalenze.
