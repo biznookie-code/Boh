@@ -328,3 +328,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 22/12 09:45 — Controllo EU
 - 30 titoli: nessuna rottura del massimo 9:00-9:30 (dati fino alle ~9:30). Chip europei deboli (ASML −1%, STM −0,9%, IFX −1,5% sotto il massimo). Nessun segnale.
+
+### 22/12 11:27 — Controllo EU
+- Rotture deboli e quasi tutte ricadute sotto il livello; ancora sopra solo Deutz, ENI, TTE, Stellantis (contro tendenza) con volume in calo e guadagno 2R 8-20 EUR. Nessun segnale.
