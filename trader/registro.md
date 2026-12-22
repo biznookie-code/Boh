@@ -331,3 +331,9 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 22/12 11:27 — Controllo EU
 - Rotture deboli e quasi tutte ricadute sotto il livello; ancora sopra solo Deutz, ENI, TTE, Stellantis (contro tendenza) con volume in calo e guadagno 2R 8-20 EUR. Nessun segnale.
+
+### 22/12 15:55 — Controllo USA
+- Nessuna rottura del massimo dei primi 15 minuti su tutti i titoli osservati; scansione watchlist 0 risultati. Nessun segnale.
+- VENDITE SUI CHIP (legge USA sull'export di chip / affitto GPU): MRVL 160,6 $ (−8,2%, minimo 160,23), WDC 347,2 $ (−5,2%, minimo 345,56), NVDA 135,6 $ (−4,1%), MU 760 (−5%). Nessuna notizia negativa specifica su Marvell.
+- Trailing stop a un passo: MRVL 159,2 $ (−0,9%), WDC 345,2 $ (−0,6%), su metà posizione. Se scattano: plusvalenze piccole ma positive (MRVL ≈ +9 €, WDC ≈ +16 €). Livelli invariati (solo verso l'alto).
+- Nota: MRVL ieri a 174,90 $ (a 0,10 $ dall'obiettivo) non incassata; oggi −8%.
