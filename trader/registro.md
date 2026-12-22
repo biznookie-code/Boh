@@ -337,3 +337,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - VENDITE SUI CHIP (legge USA sull'export di chip / affitto GPU): MRVL 160,6 $ (−8,2%, minimo 160,23), WDC 347,2 $ (−5,2%, minimo 345,56), NVDA 135,6 $ (−4,1%), MU 760 (−5%). Nessuna notizia negativa specifica su Marvell.
 - Trailing stop a un passo: MRVL 159,2 $ (−0,9%), WDC 345,2 $ (−0,6%), su metà posizione. Se scattano: plusvalenze piccole ma positive (MRVL ≈ +9 €, WDC ≈ +16 €). Livelli invariati (solo verso l'alto).
 - Nota: MRVL ieri a 174,90 $ (a 0,10 $ dall'obiettivo) non incassata; oggi −8%.
+
+### 22/12 17:27 — Controllo USA
+- Rotture dopo le 15:55: TTWO 212,03 (sotto SMA20), AMZN 271,68, V 439,11 (sopra il massimo annuale 436,50 ma prezzo > 430 $: guadagno 2R ≈ 7 EUR), ZTS 83,36, BSP 42,11 (sotto 48), TSLA 390,99 (guadagno 2R ≈ 17 EUR), NVDA 136,35 e INOD 33,16 (già in portafoglio: niente acquisti/mediate). Nessun segnale.
+- TRAILING STOP TOCCATI (metà posizione): MRVL minimo 158,16 $ < 159,2 $ (ora 158,7, −9,3%); WDC minimo 340,61 $ < 345,2 $ (ora 349,2, −4,7%). Se impostati su TR, vendute metà MRVL (≈1,25 az., ≈ +9 €) e metà WDC (≈2,4 az., ≈ +16 €). Da confermare con l'utente. NVDA 135,4 $ (−4,3%).
