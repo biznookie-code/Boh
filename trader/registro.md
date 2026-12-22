@@ -341,3 +341,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 22/12 17:27 — Controllo USA
 - Rotture dopo le 15:55: TTWO 212,03 (sotto SMA20), AMZN 271,68, V 439,11 (sopra il massimo annuale 436,50 ma prezzo > 430 $: guadagno 2R ≈ 7 EUR), ZTS 83,36, BSP 42,11 (sotto 48), TSLA 390,99 (guadagno 2R ≈ 17 EUR), NVDA 136,35 e INOD 33,16 (già in portafoglio: niente acquisti/mediate). Nessun segnale.
 - TRAILING STOP TOCCATI (metà posizione): MRVL minimo 158,16 $ < 159,2 $ (ora 158,7, −9,3%); WDC minimo 340,61 $ < 345,2 $ (ora 349,2, −4,7%). Se impostati su TR, vendute metà MRVL (≈1,25 az., ≈ +9 €) e metà WDC (≈2,4 az., ≈ +16 €). Da confermare con l'utente. NVDA 135,4 $ (−4,3%).
+- 22/12 sera — L'utente conferma: NESSUNO stop impostato su TR, posizioni WDC/MRVL/NVDA invariate. Proposta: stop di protezione sopra il pareggio (MRVL ≈152 $, WDC ≈339 $) + vendite limite agli obiettivi (MRVL 175 $; WDC metà a 372 $), da impostare subito su TR.
