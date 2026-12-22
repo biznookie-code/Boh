@@ -325,3 +325,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Xiaomi 24,50 HKD (−0,8%) ≈ 2,93 € (EURHKD 8,372), appena sotto 2,95 €.
 - Trailing invariati: WDC 345,2 $, MRVL 159,2 $. NVDA sotto il pareggio.
 - Candidati EU (solo informativi): Deutsche Telekom, Airbus, UniCredit, Leonardo (tirata), Iberdrola.
+
+### 22/12 09:45 — Controllo EU
+- 30 titoli: nessuna rottura del massimo 9:00-9:30 (dati fino alle ~9:30). Chip europei deboli (ASML −1%, STM −0,9%, IFX −1,5% sotto il massimo). Nessun segnale.
