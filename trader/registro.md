@@ -354,3 +354,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 23/12 11:27 — Controllo EU
 - 18 rotture deboli (Deutz +1,35% con volume in calo, 2R 18,9 EUR; Stellantis contro tendenza; gli altri 2R 4-9 EUR). Nessun segnale.
+
+### 23/12 15:55 — Controllo USA
+- Rotture: MRVL 161,27 (già in portafoglio), ECL 305,24 (sotto il livello swing 317 $, guadagno 2R ≈ 8 EUR), INOD 32,33 (sarebbe una mediata). Nessun segnale. HOOD 75,5 $ (sotto 80 $).
+- Posizioni (senza stop su TR): MRVL 160,2 $ (pareggio 151,5), WDC 353,5 $ (pareggio 338), NVDA 135,6 $ (pareggio 143). Giornata calma prima di Natale.
