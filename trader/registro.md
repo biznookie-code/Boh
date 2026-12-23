@@ -351,3 +351,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 23/12 09:45 — Controllo EU
 - 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
+
+### 23/12 11:27 — Controllo EU
+- 18 rotture deboli (Deutz +1,35% con volume in calo, 2R 18,9 EUR; Stellantis contro tendenza; gli altri 2R 4-9 EUR). Nessun segnale.
