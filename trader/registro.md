@@ -348,3 +348,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Xiaomi 24,78 HKD (+1,3%) ≈ 2,96 € (EURHKD 8,373), appena sopra 2,95 €.
 - Posizioni senza stop su TR (confermato 22/12). Proposti: stop MRVL 152 $, WDC 339 $; vendite limite MRVL 175 $, WDC metà 372 $.
 - Calendario feste: 24/12 Wall Street chiude alle 19:00 (ora italiana), 25/12 chiusa; Borsa Italiana e Xetra chiuse 24-25-26/12; Hong Kong mezza giornata il 24/12, chiusa 25-26/12.
+
+### 23/12 09:45 — Controllo EU
+- 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
