@@ -359,3 +359,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Rotture: MRVL 161,27 (già in portafoglio), ECL 305,24 (sotto il livello swing 317 $, guadagno 2R ≈ 8 EUR), INOD 32,33 (sarebbe una mediata). Nessun segnale. HOOD 75,5 $ (sotto 80 $).
 - Posizioni (senza stop su TR): MRVL 160,2 $ (pareggio 151,5), WDC 353,5 $ (pareggio 338), NVDA 135,6 $ (pareggio 143). Giornata calma prima di Natale.
 - Scansione watchlist: DKNG 17,46 $ sopra il massimo dei primi 15 minuti (17,35), guadagno 2R ≈ 17 EUR < 25: scartata.
+
+### 23/12 17:27 — Controllo USA
+- Nuove rotture dopo le 15:55: RSG, WM, WCN (10:20 ET), BRK-B (10:00), GPRO. Scartate: con il tetto di 400 EUR si compra 1 azione → guadagno 2R ≈ 3-5 EUR; BRK-B sopra 430 $; GPRO penny stock. Nessun segnale.
+- Posizioni: MRVL 159,9 $ (−1,0%), WDC 355,1 $ (+1,0%), NVDA 135,8 $ (+0,6%). Nessuno stop toccato (proposti MRVL 152 / WDC 339).
