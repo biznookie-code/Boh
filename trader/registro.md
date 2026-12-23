@@ -342,3 +342,9 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Rotture dopo le 15:55: TTWO 212,03 (sotto SMA20), AMZN 271,68, V 439,11 (sopra il massimo annuale 436,50 ma prezzo > 430 $: guadagno 2R ≈ 7 EUR), ZTS 83,36, BSP 42,11 (sotto 48), TSLA 390,99 (guadagno 2R ≈ 17 EUR), NVDA 136,35 e INOD 33,16 (già in portafoglio: niente acquisti/mediate). Nessun segnale.
 - TRAILING STOP TOCCATI (metà posizione): MRVL minimo 158,16 $ < 159,2 $ (ora 158,7, −9,3%); WDC minimo 340,61 $ < 345,2 $ (ora 349,2, −4,7%). Se impostati su TR, vendute metà MRVL (≈1,25 az., ≈ +9 €) e metà WDC (≈2,4 az., ≈ +16 €). Da confermare con l'utente. NVDA 135,4 $ (−4,3%).
 - 22/12 sera — L'utente conferma: NESSUNO stop impostato su TR, posizioni WDC/MRVL/NVDA invariate. Proposta: stop di protezione sopra il pareggio (MRVL ≈152 $, WDC ≈339 $) + vendite limite agli obiettivi (MRVL 175 $; WDC metà a 372 $), da impostare subito su TR.
+
+### 23/12 08:24 — Briefing
+- Ieri: S&P 500 7.318 (−0,4%), Nasdaq 24.746 (−1,1%): vendite sui chip (legge sull'export). NVDA 134,93, MRVL 161,53, WDC 351,50, MU 773,9, INOD 32,22. Futures piatti/leggermente positivi; notizia: Trump valuta il veto sulla legge sui chip → Asia in rialzo (Hang Seng +2%).
+- Xiaomi 24,78 HKD (+1,3%) ≈ 2,96 € (EURHKD 8,373), appena sopra 2,95 €.
+- Posizioni senza stop su TR (confermato 22/12). Proposti: stop MRVL 152 $, WDC 339 $; vendite limite MRVL 175 $, WDC metà 372 $.
+- Calendario feste: 24/12 Wall Street chiude alle 19:00 (ora italiana), 25/12 chiusa; Borsa Italiana e Xetra chiuse 24-25-26/12; Hong Kong mezza giornata il 24/12, chiusa 25-26/12.
