@@ -371,3 +371,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 24/12 09:45 — Controllo EU
 - Xetra e Borsa Italiana chiuse (dati di ieri). Parigi, Amsterdam e Madrid aperte mezza giornata: nessuna rottura (volumi quasi nulli). Nessun segnale.
+
+### 24/12 11:27 — Controllo EU
+- Solo Parigi/Amsterdam/Madrid (mezza giornata): LVMH e Air Liquide +0,1/0,2% sopra il massimo, volume in calo; guadagno minimo. Nessun segnale.
