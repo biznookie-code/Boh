@@ -378,3 +378,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 24/12 15:55 — Controllo USA (mezza giornata, chiusura 19:00)
 - Rotture: MAR 402,30 (1 azione col tetto 400 EUR → 2R ≈ 7 $, scartata), NVDA 143,21 (già in portafoglio, niente acquisti), GPRO (penny). Nessun segnale. HOOD massimo 79,26 nei primi 15 minuti poi 76 (sotto 80 $).
 - Posizioni: NVDA 142,7 $ (+1,3%, massimo 143,35 = al pareggio ≈143), MRVL 163,2 $ (−0,9%), WDC 363,5 $ (+0,2%, massimo 365), MU 777, INOD 31,65.
+
+### 24/12 17:27 — Controllo USA
+- Nuove rotture: AAPL, V, RSG, WM, WCN, ZTS, CSX (1-8 azioni col tetto → 2R 5-10 $), BSP/MDT/ECL (sotto i livelli 48/95,20/317 $), IONQ 31,57 (11:20 ET; 2R ≈ 25 EUR al limite, ma SMA50<200 e −29% in 3 mesi = rimbalzo contro tendenza, volumi festivi). Nessun segnale.
+- Posizioni: NVDA 143,1 $ (+1,7%, al pareggio), MRVL 162,5 $ (−1,3%), WDC 362,8 $.
