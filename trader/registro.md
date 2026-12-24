@@ -374,3 +374,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 24/12 11:27 — Controllo EU
 - Solo Parigi/Amsterdam/Madrid (mezza giornata): LVMH e Air Liquide +0,1/0,2% sopra il massimo, volume in calo; guadagno minimo. Nessun segnale.
+
+### 24/12 15:55 — Controllo USA (mezza giornata, chiusura 19:00)
+- Rotture: MAR 402,30 (1 azione col tetto 400 EUR → 2R ≈ 7 $, scartata), NVDA 143,21 (già in portafoglio, niente acquisti), GPRO (penny). Nessun segnale. HOOD massimo 79,26 nei primi 15 minuti poi 76 (sotto 80 $).
+- Posizioni: NVDA 142,7 $ (+1,3%, massimo 143,35 = al pareggio ≈143), MRVL 163,2 $ (−0,9%), WDC 363,5 $ (+0,2%, massimo 365), MU 777, INOD 31,65.
