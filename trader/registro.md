@@ -368,3 +368,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Ieri: S&P 500 7.378 (+0,8%), Nasdaq 25.029 (+1,1%). NVDA 140,81 (+4,4%), MRVL 164,58 (+1,9%), WDC 362,62 (+3,2%), MU 771, INOD 31,67. Futures in rialzo (~+0,5%).
 - Xiaomi 25,28 HKD (+2,3%) ≈ 3,02 € (EURHKD 8,376); auto elettriche cinesi in rialzo (attese di sostegno dal governo).
 - Oggi: Borsa Italiana/Xetra chiuse; Wall Street chiude alle 19:00; Hong Kong mezza giornata. Solo controllo USA delle 15:55.
+
+### 24/12 09:45 — Controllo EU
+- Xetra e Borsa Italiana chiuse (dati di ieri). Parigi, Amsterdam e Madrid aperte mezza giornata: nessuna rottura (volumi quasi nulli). Nessun segnale.
