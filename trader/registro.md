@@ -363,3 +363,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 23/12 17:27 — Controllo USA
 - Nuove rotture dopo le 15:55: RSG, WM, WCN (10:20 ET), BRK-B (10:00), GPRO. Scartate: con il tetto di 400 EUR si compra 1 azione → guadagno 2R ≈ 3-5 EUR; BRK-B sopra 430 $; GPRO penny stock. Nessun segnale.
 - Posizioni: MRVL 159,9 $ (−1,0%), WDC 355,1 $ (+1,0%), NVDA 135,8 $ (+0,6%). Nessuno stop toccato (proposti MRVL 152 / WDC 339).
+
+### 24/12 08:24 — Briefing
+- Ieri: S&P 500 7.378 (+0,8%), Nasdaq 25.029 (+1,1%). NVDA 140,81 (+4,4%), MRVL 164,58 (+1,9%), WDC 362,62 (+3,2%), MU 771, INOD 31,67. Futures in rialzo (~+0,5%).
+- Xiaomi 25,28 HKD (+2,3%) ≈ 3,02 € (EURHKD 8,376); auto elettriche cinesi in rialzo (attese di sostegno dal governo).
+- Oggi: Borsa Italiana/Xetra chiuse; Wall Street chiude alle 19:00; Hong Kong mezza giornata. Solo controllo USA delle 15:55.
