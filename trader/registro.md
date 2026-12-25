@@ -382,3 +382,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 24/12 17:27 — Controllo USA
 - Nuove rotture: AAPL, V, RSG, WM, WCN, ZTS, CSX (1-8 azioni col tetto → 2R 5-10 $), BSP/MDT/ECL (sotto i livelli 48/95,20/317 $), IONQ 31,57 (11:20 ET; 2R ≈ 25 EUR al limite, ma SMA50<200 e −29% in 3 mesi = rimbalzo contro tendenza, volumi festivi). Nessun segnale.
 - Posizioni: NVDA 143,1 $ (+1,7%, al pareggio), MRVL 162,5 $ (−1,3%), WDC 362,8 $.
+
+### 25/12 08:24 — Briefing (Natale, borse chiuse)
+- 24/12 (mezza giornata): S&P 500 7.431 (+0,7%, nuovo massimo), Nasdaq 25.187 (+0,6%). NVDA 141,83, MRVL 160,61, WDC 359,77, MU 760,19, INOD 31,70, HOOD 76,64.
+- Xiaomi 25,22 HKD ≈ 3,01 € (EURHKD 8,384). Hong Kong chiusa 25-26/12.
+- 26/12: Europa e Hong Kong chiuse, Wall Street aperta (controlli 15:55 e 17:27, riepilogo settimanale).
