@@ -36,5 +36,25 @@
   "max_loss_per_trade_eur": 40,
   "risk_change_2026_12_17": "Rischio massimo per operazione alzato da 25 a 40 EUR su richiesta dell'utente (17/12). Limite giornaliero invariato a 50 EUR finché l'utente non decide diversamente.",
   "no_new_purchases_until": "2026-12-31",
-  "no_new_purchases_note": "Decisione dell'utente del 17/12: NESSUN altro acquisto a dicembre (né swing né lungo termine, Medtronic seconda tranche inclusa). I controlli si concentrano sulle uscite (obiettivi, trailing stop, plusvalenze); eventuali segnali di acquisto solo in una riga come informazione per gennaio, senza piano completo."
+  "no_new_purchases_note": "Decisione dell'utente del 17/12: NESSUN altro acquisto a dicembre (né swing né lungo termine, Medtronic seconda tranche inclusa). I controlli si concentrano sulle uscite (obiettivi, trailing stop, plusvalenze); eventuali segnali di acquisto solo in una riga come informazione per gennaio, senza piano completo.",
+  "rules_from_2027_01_01": {
+    "decided": "26/12/2026: approvato dall'utente dopo l'analisi 'zero plusvalenze a dicembre' (il tetto di 400 EUR per posizione rendeva impossibile il minimo di 25 EUR).",
+    "risk_per_trade_eur": 40,
+    "max_daily_loss_eur": 50,
+    "max_position_eur": 1500,
+    "position_note": "Una posizione swing alla volta (al massimo 2), fino a 1.500 EUR ciascuna; quantità = min(40 EUR / rischio per azione, 1.500 EUR / prezzo). Sempre almeno 1.000 EUR liquidi di riserva. Il capitale torna disponibile alla vendita.",
+    "min_gain_at_target_eur": 25,
+    "min_reward_risk": 2.0,
+    "setups": {
+      "A_pullback_daily": "Ritracciamento in tendenza: titolo con SMA20>SMA50 e SMA50>SMA200 che tocca la SMA20 (o la SMA50) e chiude in rialzo sul giornaliero. Stop sotto il minimo del ritracciamento; obiettivo 2R (tipicamente +8-15%).",
+      "B_breakout_daily": "Rottura del massimo a 20 giorni (o di un livello chiave) sul grafico giornaliero con volume >1,5x la media, RSI non sopra 75. Stop sotto il livello rotto o il minimo del giorno di rottura.",
+      "C_intraday_orb": "Rottura del massimo dei primi 15 minuti (USA) / 30 minuti (Europa): solo se in tendenza e con guadagno all'obiettivo >= 25 EUR con il nuovo tetto."
+    },
+    "holding_period": "Da 2 giorni a 3 settimane; uscita anticipata se il motivo dell'ingresso viene meno. Niente ingressi nei 2 giorni prima dei risultati trimestrali.",
+    "mandatory_orders": "Ogni ingresso: ordine collegato SUBITO su Trade Republic con stop-loss e vendita limite a +1R su metà; sull'altra metà trailing stop a distanza 1R mai sotto il pareggio (o vendita limite a 2R).",
+    "open_positions_limit_sells": "Per le posizioni aperte in guadagno proporre SEMPRE vendite limite agli obiettivi già impostate su TR (WDC metà 372 $, MRVL 175 $, NVDA metà 155 $) e ricordarlo nei controlli finché l'utente non conferma.",
+    "no_averaging_down": true,
+    "only_single_stocks_for_gains": "Le plusvalenze che compensano le minusvalenze vengono solo da azioni singole; le perdite degli ETF creano minusvalenze utilizzabili.",
+    "goal": "Recuperare circa 1.770 EUR entro il 2030: circa 450 EUR l'anno, 35-40 EUR al mese (1-2 operazioni buone al mese)."
+  }
 }
