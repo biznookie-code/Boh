@@ -115,3 +115,8 @@ Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello ind
 - **Marvell (MRVL): VENDUTA TUTTA** il 28/12 (2,429047 azioni per 351,48 €, ≈144,70 €/azione). Costo ≈351,87 € → risultato ≈ −0,4 € (−1,4 € con la commissione). Posizione chiusa.
 - **Western Digital (WDC): venduta in parte** il 28/12 (1,232475 azioni per 400,00 €, ≈324,55 €/azione). Costo medio ≈320,8 €/azione → plusvalenza ≈ +4,6 € (+3,6 € con la commissione). Restano ≈3,5 azioni (costo ≈1.122 €, pareggio ≈338 $ / ≈321 €).
 - L'utente valuta di aggiungere su Medtronic (piano: seconda tranche sotto 85 $; swing sopra 95,20 $ con volume; acquisti fermi fino al 31/12 per sua decisione).
+
+## LLY – Eli Lilly (NYSE, ISIN US5324571083), aggiunta il 28/12
+- Farmaceutica (diabete/obesità: Mounjaro, Zepbound; nuovo farmaco Glemway in lancio a gennaio 2027). 28/12: 1.351,54 $; SMA20 1.367,5, SMA50 1.364,4, SMA200 1.159,9; massimo 52 sett. 1.475,25 $; +25% nel 2026; consenso analisti >1.530 $.
+- 28/12: l'utente vuole comprare circa 300 € a LUNGO TERMINE (orizzonte 4 anni, per generare plusvalenze entro la scadenza delle minusvalenze), usando il ricavato delle vendite di WDC/MRVL.
+- Piano lungo termine: acquisto limite; livello di revisione sotto la SMA200 (~1.160 $, circa −14%); niente mediate in perdita; eventuale seconda tranche da gennaio su chiusura sopra ~1.370 $ con volume o su ritorno verso la SMA200. Trimestrale a inizio febbraio. Plusvalenza da realizzare (anche in parte) entro la scadenza delle minusvalenze più vecchie.
