@@ -403,3 +403,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 28/12 11:27 — Controllo EU
 - 8 rotture minime (+0,1/0,35%, 2R 2-12 EUR; Deutz, STMicro, Prysmian, TotalEnergies...). Nessun segnale.
+
+### 28/12 — Vendite dell'utente
+- MRVL venduta tutta (351,48 €, ≈ −0,4 €), WDC venduta in parte (1,232 azioni, 400 €, ≈ +4,6 €). Plusvalenze nette realizzate ≈ +2 € (dopo commissioni). Restano WDC ≈3,5 azioni, NVDA, INOD, Xiaomi, ETF, MDT.

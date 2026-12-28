@@ -110,3 +110,8 @@ Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello ind
 - 22/12: 75,31 $ (~70,3 €); massimo a 52 settimane 126,74 $, minimo 61,26 $ (−40% dal massimo, −37% in un anno). SMA20 ≈70 $ (+7,5%), SMA50 ≈80 $ (−5,7%); SMA50 < SMA200 (tendenza di fondo negativa); RSI 50. Rimbalzo dal minimo di ~62 $ (+21% in un mese).
 - Q3 2026: ricavi 1,42 mld $ (+12%), utile per azione 0,51 $ (−16%); cripto −55%, interessi −9%, scommesse su eventi ×6, opzioni +31%. Cantor: obiettivo 105 $ (da 120). Rischio regolamentare sulle scommesse su eventi.
 - Piano (da gennaio): swing SOLO su chiusura sopra la SMA50 (~80 $) con volume alto; stop largo (sotto il minimo dei primi 15 minuti o ~5-7%), poche azioni (lezione IonQ). Rimbalzo fallito sotto 67 $. Niente ingressi nei 2 giorni prima della trimestrale (metà febbraio circa). Azione singola: le plusvalenze compensano le minusvalenze.
+
+## Aggiornamento posizioni 28/12
+- **Marvell (MRVL): VENDUTA TUTTA** il 28/12 (2,429047 azioni per 351,48 €, ≈144,70 €/azione). Costo ≈351,87 € → risultato ≈ −0,4 € (−1,4 € con la commissione). Posizione chiusa.
+- **Western Digital (WDC): venduta in parte** il 28/12 (1,232475 azioni per 400,00 €, ≈324,55 €/azione). Costo medio ≈320,8 €/azione → plusvalenza ≈ +4,6 € (+3,6 € con la commissione). Restano ≈3,5 azioni (costo ≈1.122 €, pareggio ≈338 $ / ≈321 €).
+- L'utente valuta di aggiungere su Medtronic (piano: seconda tranche sotto 85 $; swing sopra 95,20 $ con volume; acquisti fermi fino al 31/12 per sua decisione).
