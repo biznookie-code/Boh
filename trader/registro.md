@@ -410,3 +410,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 28/12 15:55 — Controllo USA
 - Rotture: WM 243,20, ZTS 84,35, CSX 49,76, BRK-B, BSP 41,46 (sotto 48 $), WDC 356,75 e MRVL 159,61 (titoli dell'utente / appena venduto). Col tetto di dicembre 2R 5-10 $: nessun segnale.
 - I chip hanno recuperato in apertura: MRVL 159,2 $ (−0,9%, minimo 155,76; venduta stamattina a ≈154,6 $ equivalenti), WDC 356,5 $ (−0,9%), NVDA 139,05 (−2%), MU 739 (−2,8%), INOD 30,66 (−3,3%). MDT 94,27 (sotto SMA50 96,55).
+
+### 28/12 17:27 — Controllo USA
+- Nuove rotture dopo le 15:55: TTWO, MAR, AMZN, V, GILD, RSG, WCN, ELF (2R 5-13 $ col tetto di dicembre), ANF 195,62 (10:00 ET; 2R ≈26 EUR ma ora 194,00, tornata SOTTO il massimo 195,15 → scartata), NVDA (dell'utente), GPRO. Nessun segnale.
+- Nota: ANF (segnale del 16/12 a 182,20, non preso) oggi ≈194 (+6,5%), al massimo dell'anno: avrebbe raggiunto l'obiettivo.
+- Chip di nuovo in calo nel pomeriggio: MRVL 157,4 (−2%), WDC 352,1 (−2,1%), NVDA 139,8 (−1,5%), MU 735 (−3,3%), INOD 30,32 (−4,4%). MDT 94,16.
