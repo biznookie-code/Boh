@@ -400,3 +400,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 28/12 09:45 — Controllo EU
 - 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
 - 28/12 ~10:00: MRVL ~154,6 $, WDC ~347 $, NVDA ~137,6 $ prima dell'apertura USA (−3/4%, legge sui chip). L'utente decide di LASCIARE TUTTO INVARIATO (niente stop, niente vendite) e aspettare gennaio. Nei controlli: solo informazione sui livelli (MRVL pareggio 151,5; WDC pareggio 338; NVDA da ripensare sotto 118; INOD allarme 27,84), senza insistere.
+
+### 28/12 11:27 — Controllo EU
+- 8 rotture minime (+0,1/0,35%, 2R 2-12 EUR; Deutz, STMicro, Prysmian, TotalEnergies...). Nessun segnale.
