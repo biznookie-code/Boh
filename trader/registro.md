@@ -406,3 +406,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 28/12 — Vendite dell'utente
 - MRVL venduta tutta (351,48 €, ≈ −0,4 €), WDC venduta in parte (1,232 azioni, 400 €, ≈ +4,6 €). Plusvalenze nette realizzate ≈ +2 € (dopo commissioni). Restano WDC ≈3,5 azioni, NVDA, INOD, Xiaomi, ETF, MDT.
+
+### 28/12 15:55 — Controllo USA
+- Rotture: WM 243,20, ZTS 84,35, CSX 49,76, BRK-B, BSP 41,46 (sotto 48 $), WDC 356,75 e MRVL 159,61 (titoli dell'utente / appena venduto). Col tetto di dicembre 2R 5-10 $: nessun segnale.
+- I chip hanno recuperato in apertura: MRVL 159,2 $ (−0,9%, minimo 155,76; venduta stamattina a ≈154,6 $ equivalenti), WDC 356,5 $ (−0,9%), NVDA 139,05 (−2%), MU 739 (−2,8%), INOD 30,66 (−3,3%). MDT 94,27 (sotto SMA50 96,55).
