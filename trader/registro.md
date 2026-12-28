@@ -396,3 +396,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Notizia: Trump lascerà diventare legge la legge sui chip (export) → Asia in calo; futures Nasdaq ~−0,7%, S&P piatti. Rischio per MRVL/WDC/NVDA/MU (stop proposti MRVL 152, WDC 339 non impostati).
 - Xiaomi 24,06 HKD (−4,6%) ≈ 2,87 € (EURHKD 8,375): SOTTO il livello di 2,95 €.
 - Europa riapre oggi (DAX 26.306, FTSE MIB 51.193 al 23/12).
+
+### 28/12 09:45 — Controllo EU
+- 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
