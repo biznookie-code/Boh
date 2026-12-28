@@ -390,3 +390,9 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 26/12 — Nuove regole da gennaio (approvate dall'utente)
 - Zero plusvalenze dai segnali a dicembre: il tetto di 400 EUR per posizione rendeva quasi impossibile il minimo di 25 EUR. Dal 1/1/2027: tetto 1.500 EUR per posizione (rischio invariato 40 EUR, 50 al giorno, 1.000 EUR di riserva), setup anche di più giorni sul grafico giornaliero (ritracciamento in tendenza, rottura del massimo a 20 giorni), obiettivo 2R (+8-15%), durata 2 giorni-3 settimane, vendite limite obbligatorie sulle posizioni in guadagno. Dettagli in config.json rules_from_2027_01_01. Prompt dei 4 controlli aggiornati.
+
+### 28/12 08:24 — Briefing
+- Wall Street chiusa anche il 26/12 (nessun dato); ultima chiusura 24/12: S&P 7.431, Nasdaq 25.187. NVDA 141,83, MRVL 160,61, WDC 359,77, MU 760,19, MDT 94,26, ECL 306,82, HOOD 76,64.
+- Notizia: Trump lascerà diventare legge la legge sui chip (export) → Asia in calo; futures Nasdaq ~−0,7%, S&P piatti. Rischio per MRVL/WDC/NVDA/MU (stop proposti MRVL 152, WDC 339 non impostati).
+- Xiaomi 24,06 HKD (−4,6%) ≈ 2,87 € (EURHKD 8,375): SOTTO il livello di 2,95 €.
+- Europa riapre oggi (DAX 26.306, FTSE MIB 51.193 al 23/12).
