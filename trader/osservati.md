@@ -120,3 +120,4 @@ Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello ind
 - Farmaceutica (diabete/obesità: Mounjaro, Zepbound; nuovo farmaco Glemway in lancio a gennaio 2027). 28/12: 1.351,54 $; SMA20 1.367,5, SMA50 1.364,4, SMA200 1.159,9; massimo 52 sett. 1.475,25 $; +25% nel 2026; consenso analisti >1.530 $.
 - 28/12: l'utente vuole comprare circa 300 € a LUNGO TERMINE (orizzonte 4 anni, per generare plusvalenze entro la scadenza delle minusvalenze), usando il ricavato delle vendite di WDC/MRVL.
 - Piano lungo termine: acquisto limite; livello di revisione sotto la SMA200 (~1.160 $, circa −14%); niente mediate in perdita; eventuale seconda tranche da gennaio su chiusura sopra ~1.370 $ con volume o su ritorno verso la SMA200. Trimestrale a inizio febbraio. Plusvalenza da realizzare (anche in parte) entro la scadenza delle minusvalenze più vecchie.
+- 29/12: l'utente conferma di NON aver comprato Eli Lilly (resta in osservazione, piano invariato).
