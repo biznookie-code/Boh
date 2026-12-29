@@ -419,3 +419,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 29/12 08:24 — Briefing
 - 28/12: S&P 7.419 (−0,2%), Nasdaq 25.091 (−0,4%); chip recuperati in chiusura: NVDA 141,85 (pari), WDC 358,47, MRVL 161,91 (venduta a ≈154,6 $ equivalenti), MU 746,26, INOD 30,62. LLY 1.346,24, MDT 93,56, ECL 306,3, HOOD 73,83. Futures piatti/leggermente positivi (notizie: attacchi a Cuba).
 - Xiaomi 24,08 HKD ≈ 2,88 € (EURHKD 8,36), sotto 2,95 €. Consegne di dicembre il 1/1.
+
+### 29/12 09:45 — Controllo EU
+- 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
