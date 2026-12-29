@@ -121,3 +121,7 @@ Ingresso solo con rottura del massimo dei primi 15 minuti E sopra il livello ind
 - 28/12: l'utente vuole comprare circa 300 € a LUNGO TERMINE (orizzonte 4 anni, per generare plusvalenze entro la scadenza delle minusvalenze), usando il ricavato delle vendite di WDC/MRVL.
 - Piano lungo termine: acquisto limite; livello di revisione sotto la SMA200 (~1.160 $, circa −14%); niente mediate in perdita; eventuale seconda tranche da gennaio su chiusura sopra ~1.370 $ con volume o su ritorno verso la SMA200. Trimestrale a inizio febbraio. Plusvalenza da realizzare (anche in parte) entro la scadenza delle minusvalenze più vecchie.
 - 29/12: l'utente conferma di NON aver comprato Eli Lilly (resta in osservazione, piano invariato).
+
+## MRNA – Moderna e IONQ – IonQ: livelli aggiornati il 29/12
+- **MRNA** 251,80 $ (+7% il 29/12: corte d'appello evita pagamento di 1,3 mld $ sui brevetti COVID; risultati positivi con Recordati). +700% in un anno, SMA50>SMA200, molto volatile. Da gennaio: (B) chiusura sopra il massimo recente ~269 $ con volume alto, oppure (A) ritracciamento verso SMA20 ~243 $ e ripartenza; stop sotto ~234 $ (minimo del 28/12); posizione ~500-600 € (rischio 40 €). Niente ingressi dopo giornate da +7%.
+- **IONQ** 32,66 $ (+9,7% il 29/12: ingresso nell'S&P MidCap 400, volume doppio). Tendenza di fondo negativa (SMA50<SMA200, −55% dal massimo). Solo osservazione: considerare SOLO su chiusura sopra 36,70 $ (massimo del 18/12) con volume alto, poche azioni e stop largo (lezione del 16/12). Effetto indice spesso temporaneo.
