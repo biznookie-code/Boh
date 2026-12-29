@@ -422,3 +422,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 29/12 09:45 — Controllo EU
 - 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
+
+### 29/12 11:27 — Controllo EU
+- 9 rotture deboli, quasi tutte già tornate sotto il massimo; ENI/TotalEnergies +0,1% (2R 4-8 EUR). Nessun segnale.
