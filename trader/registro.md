@@ -429,3 +429,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 29/12 15:55 — Controllo USA
 - Unica rottura: ELF 96,83 (2R ≈15 $ col tetto di dicembre) → scartata. Scansione watchlist: 0. Nessun segnale.
 - WDC 357,5 (−0,3%), NVDA 141,3 (−0,4%), MRVL 160,0, MU 730 (−2,1%), INOD 30,56, MDT 93,28, LLY 1.345,8 (sotto 1.370).
+
+### 29/12 17:27 — Controllo USA
+- Nuove rotture: MAR 406,27 (1 azione, 2R ≈4 $), MRNA 245,02 (10:40 ET; rischio 11 $, 1 azione col tetto → 2R ≈21 EUR < 25). Nessun segnale. IONQ +9,7% (32,43) senza rottura del massimo.
+- WDC 354,05 (−1,2%), NVDA 141,16, MU 728,5 (−2,4%), INOD 30,09, MDT 93,17, LLY 1.345,6.
