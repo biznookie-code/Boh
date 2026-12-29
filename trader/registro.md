@@ -415,3 +415,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Nuove rotture dopo le 15:55: TTWO, MAR, AMZN, V, GILD, RSG, WCN, ELF (2R 5-13 $ col tetto di dicembre), ANF 195,62 (10:00 ET; 2R ≈26 EUR ma ora 194,00, tornata SOTTO il massimo 195,15 → scartata), NVDA (dell'utente), GPRO. Nessun segnale.
 - Nota: ANF (segnale del 16/12 a 182,20, non preso) oggi ≈194 (+6,5%), al massimo dell'anno: avrebbe raggiunto l'obiettivo.
 - Chip di nuovo in calo nel pomeriggio: MRVL 157,4 (−2%), WDC 352,1 (−2,1%), NVDA 139,8 (−1,5%), MU 735 (−3,3%), INOD 30,32 (−4,4%). MDT 94,16.
+
+### 29/12 08:24 — Briefing
+- 28/12: S&P 7.419 (−0,2%), Nasdaq 25.091 (−0,4%); chip recuperati in chiusura: NVDA 141,85 (pari), WDC 358,47, MRVL 161,91 (venduta a ≈154,6 $ equivalenti), MU 746,26, INOD 30,62. LLY 1.346,24, MDT 93,56, ECL 306,3, HOOD 73,83. Futures piatti/leggermente positivi (notizie: attacchi a Cuba).
+- Xiaomi 24,08 HKD ≈ 2,88 € (EURHKD 8,36), sotto 2,95 €. Consegne di dicembre il 1/1.
