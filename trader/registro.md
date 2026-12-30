@@ -438,3 +438,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - 29/12: S&P 7.393 (−0,3%), Nasdaq 24.936 (−0,6%). NVDA 140,11, WDC 350,88, MU 712,35 (−4,5%), INOD 29,81, MDT 93,36, LLY 1.350,39, MRNA 251,0, IONQ 32,05, HOOD 72,07. Futures leggermente positivi; oggi verbali della Fed (20:00).
 - Xiaomi 24,16 HKD ≈ 2,90 € (EURHKD 8,332).
 - Calendario: 31/12 Xetra e Borsa Italiana chiuse, Wall Street aperta; 1/1 tutto chiuso.
+
+### 30/12 09:45 — Controllo EU
+- 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
