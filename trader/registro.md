@@ -433,3 +433,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 29/12 17:27 — Controllo USA
 - Nuove rotture: MAR 406,27 (1 azione, 2R ≈4 $), MRNA 245,02 (10:40 ET; rischio 11 $, 1 azione col tetto → 2R ≈21 EUR < 25). Nessun segnale. IONQ +9,7% (32,43) senza rottura del massimo.
 - WDC 354,05 (−1,2%), NVDA 141,16, MU 728,5 (−2,4%), INOD 30,09, MDT 93,17, LLY 1.345,6.
+
+### 30/12 08:24 — Briefing
+- 29/12: S&P 7.393 (−0,3%), Nasdaq 24.936 (−0,6%). NVDA 140,11, WDC 350,88, MU 712,35 (−4,5%), INOD 29,81, MDT 93,36, LLY 1.350,39, MRNA 251,0, IONQ 32,05, HOOD 72,07. Futures leggermente positivi; oggi verbali della Fed (20:00).
+- Xiaomi 24,16 HKD ≈ 2,90 € (EURHKD 8,332).
+- Calendario: 31/12 Xetra e Borsa Italiana chiuse, Wall Street aperta; 1/1 tutto chiuso.
