@@ -448,3 +448,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 30/12 15:55 — Controllo USA
 - Rotture: WDC 355,90 (rischio 7 $, 1 azione col tetto → 2R ≈14 $), IONQ 33,13 (contro tendenza, sotto 36,70), BSP 43,69 (sotto 48). Scansione 0. Nessun segnale.
 - WDC 355,36 (+1,3%), NVDA 138,74 (−1,0%), MU 715,5, INOD 29,66, MDT 93,39, LLY 1.348,3, MRNA 262,21 (+4,5%, vicina a 269), IONQ 33,15.
+
+### 30/12 17:27 — Controllo USA
+- Nuove rotture: MAR 409,92, AMZN 275,27, ZTS 83,11 → col tetto di dicembre 2R tra 3 e 7 $. WDC tornata sotto (350,67). Nessun segnale.
+- NVDA 137,15 (−2,1%), MU 701,6, INOD 29,33, MDT 92,96, LLY 1.345,8, MRNA 257,26, IONQ 33,52, BSP 42,46.
