@@ -441,3 +441,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 30/12 09:45 — Controllo EU
 - 30 titoli: nessuno sopra il massimo 9:00-9:30. Nessun segnale.
+
+### 30/12 11:27 — Controllo EU
+- 14 rotture minime (max +0,33% STMicro), 2R tra 0 e 8 EUR. Nessun segnale.
