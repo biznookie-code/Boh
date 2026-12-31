@@ -452,3 +452,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 30/12 17:27 — Controllo USA
 - Nuove rotture: MAR 409,92, AMZN 275,27, ZTS 83,11 → col tetto di dicembre 2R tra 3 e 7 $. WDC tornata sotto (350,67). Nessun segnale.
 - NVDA 137,15 (−2,1%), MU 701,6, INOD 29,33, MDT 92,96, LLY 1.345,8, MRNA 257,26, IONQ 33,52, BSP 42,46.
+
+### 31/12 08:24 — Briefing
+- 30/12: S&P 7.331 (−0,8%), Nasdaq 24.730 (−0,8%). NVDA 136,67, WDC 352,82, MU 698,2, INOD 30,27, MDT 92,99, LLY 1.339,3, MRNA 259,88, IONQ 33,92, HOOD 70,28, ECL 304,19.
+- Xiaomi 24,52 HKD ≈ 2,95 € (EURHKD 8,299), +1,7%; HK mezza seduta.
+- Oggi: Europa chiusa, Wall Street aperta orario pieno; 1/1 tutto chiuso. Dal 1/1 nuove regole.
