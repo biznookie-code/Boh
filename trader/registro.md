@@ -460,3 +460,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 31/12 09:45 — Controllo EU
 - Xetra e Borsa Italiana chiuse (Yahoo dà solo i dati del 30/12). Nessun segnale.
+
+### 31/12 11:27 — Controllo EU
+- Xetra e Borsa Italiana chiuse. Nessun segnale.
