@@ -467,3 +467,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 31/12 15:55 — Controllo USA
 - Rotture: TTWO 205,91, RSG 251,60, WM 241,20 (sotto 247,40), WCN 174,26 → col tetto di dicembre 2R tra 2 e 5 $; GPRO esclusa. Scansione 0. Nessun segnale.
 - WDC 350,3, NVDA 135,37 (−1,0%), MU 686,9 (−1,6%), INOD 29,74, MDT 92,88, LLY 1.337,6, MRNA 259,08, IONQ 32,81.
+
+### 31/12 17:27 — Controllo USA
+- Nuove rotture minime: MDT 93,01 (già tornata a 92,60, sotto la media 50gg 96,55), ELF 95,94, CSX 49,51 → 2R sotto 25 EUR. Nessun segnale. Fine dicembre: nessun segnale preso, plusvalenze del mese ≈ +2 EUR (WDC/MRVL).
+- WDC 348,3 (−1,3%), NVDA 134,96 (−1,3%), MU 685, INOD 29,60, LLY 1.324 (−1,1%), MRNA 252,2 (−2,9%), IONQ 32,64.
