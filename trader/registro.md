@@ -463,3 +463,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 31/12 11:27 — Controllo EU
 - Xetra e Borsa Italiana chiuse. Nessun segnale.
+
+### 31/12 15:55 — Controllo USA
+- Rotture: TTWO 205,91, RSG 251,60, WM 241,20 (sotto 247,40), WCN 174,26 → col tetto di dicembre 2R tra 2 e 5 $; GPRO esclusa. Scansione 0. Nessun segnale.
+- WDC 350,3, NVDA 135,37 (−1,0%), MU 686,9 (−1,6%), INOD 29,74, MDT 92,88, LLY 1.337,6, MRNA 259,08, IONQ 32,81.
