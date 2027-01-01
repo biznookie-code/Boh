@@ -488,3 +488,6 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - Xiaomi: 26,72 → 24,46 HKD (−8,5%), ≈ 2,96 €; tenuta a lungo termine (piano di riduzione sospeso dall'utente). Consegne di dicembre in arrivo.
 - Errori del mese: 2 mediate su Nvidia (400 €, budget swing esaurito il 17/12); stop sopra il prezzo (Leonardo); obiettivi toccati senza ordini limite (Travelers 7/12, WDC 372-380 $ il 17/12, ≈ −50 € di plusvalenza persa); acquisto Marvell prima dei risultati.
 - Obiettivi di gennaio: 1) prima plusvalenza vera con le nuove regole (≥ 25 € netti); 2) ordine collegato (stop + vendita limite a +1R) inserito SUBITO a ogni ingresso, e vendite limite su WDC metà 372 $ / NVDA metà 155 $; 3) commissioni ≤ 10 €, riserva ≥ 1.000 €, nessuna mediata.
+
+### 01/01 11:27 — Controllo EU
+- Borse chiuse (Capodanno). Xiaomi: consegne di dicembre non ancora pubblicate; novembre record 51.254; a fine novembre raggiunto solo ≈70,5% dell'obiettivo 2026 di 550.000 (obiettivo annuale quasi certamente mancato; vicino a 1 milione di consegne cumulative).
