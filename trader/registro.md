@@ -495,3 +495,4 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 01/01 17:27 — Riepilogo settimana 28/12-1/1
 - Wall Street chiusa (Capodanno). Segnali proposti nella settimana: nessuno (tutti scartati per guadagno < 25 EUR col tetto di dicembre). Risultato segnali: 0 EUR. Plusvalenze realizzate: ≈ +2 EUR (vendite WDC/MRVL del 28/12) su 1.770.
 - Prima seduta del 2027: lunedì 4/1 (2-3/1 weekend).
+- 01/01 sera — Xiaomi: consegne 2026 oltre 430.000 auto (≈78% dell'obiettivo di 550.000, mancato); dicembre stimato oltre 42.000 (calo da 51.254 di novembre; dato CPCA esatto in arrivo). Primo effetto sul prezzo a Hong Kong lunedì 4/1 (HK chiusa 1/1).
