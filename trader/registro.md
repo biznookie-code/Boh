@@ -491,3 +491,7 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 
 ### 01/01 11:27 — Controllo EU
 - Borse chiuse (Capodanno). Xiaomi: consegne di dicembre non ancora pubblicate; novembre record 51.254; a fine novembre raggiunto solo ≈70,5% dell'obiettivo 2026 di 550.000 (obiettivo annuale quasi certamente mancato; vicino a 1 milione di consegne cumulative).
+
+### 01/01 17:27 — Riepilogo settimana 28/12-1/1
+- Wall Street chiusa (Capodanno). Segnali proposti nella settimana: nessuno (tutti scartati per guadagno < 25 EUR col tetto di dicembre). Risultato segnali: 0 EUR. Plusvalenze realizzate: ≈ +2 EUR (vendite WDC/MRVL del 28/12) su 1.770.
+- Prima seduta del 2027: lunedì 4/1 (2-3/1 weekend).
