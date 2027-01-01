@@ -471,3 +471,8 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 ### 31/12 17:27 — Controllo USA
 - Nuove rotture minime: MDT 93,01 (già tornata a 92,60, sotto la media 50gg 96,55), ELF 95,94, CSX 49,51 → 2R sotto 25 EUR. Nessun segnale. Fine dicembre: nessun segnale preso, plusvalenze del mese ≈ +2 EUR (WDC/MRVL).
 - WDC 348,3 (−1,3%), NVDA 134,96 (−1,3%), MU 685, INOD 29,60, LLY 1.324 (−1,1%), MRNA 252,2 (−2,9%), IONQ 32,64.
+
+### 01/01/2027 08:24 — Briefing
+- 31/12: S&P 7.265,6 (−0,9%), Nasdaq 24.493 (−1,0%). NVDA 134,85, WDC 346,05, MU 680,0, INOD 30,34, MDT 92,60, LLY 1.326,7, MRNA 255,0, IONQ 32,49, HOOD 69,96, ECL 299,56 (vicina a 298 lungo termine).
+- Xiaomi 24,46 HKD ≈ 2,96 € (EURHKD 8,27). Consegne auto di dicembre non ancora uscite.
+- Oggi borse chiuse ovunque. Da oggi valgono le regole rules_from_2027_01_01.
