@@ -476,3 +476,15 @@ Bilancio 23/11-14/12: Leonardo −2/−3 € (stop errato), Travelers ~0 € (ob
 - 31/12: S&P 7.265,6 (−0,9%), Nasdaq 24.493 (−1,0%). NVDA 134,85, WDC 346,05, MU 680,0, INOD 30,34, MDT 92,60, LLY 1.326,7, MRNA 255,0, IONQ 32,49, HOOD 69,96, ECL 299,56 (vicina a 298 lungo termine).
 - Xiaomi 24,46 HKD ≈ 2,96 € (EURHKD 8,27). Consegne auto di dicembre non ancora uscite.
 - Oggi borse chiuse ovunque. Da oggi valgono le regole rules_from_2027_01_01.
+
+## Resoconto di dicembre 2026 (preparato l'1/1/2027)
+
+- Operazioni chiuse nel mese (stime, da verificare con l'app): Leonardo swing ≈ −2/−3 € (stop inserito sopra il prezzo, 3/12); Travelers ≈ pareggio/+1 € (10/12); Gilead stop a pareggio ≈ −1 € (11-14/12); Marvell ≈ −0,4 € e WDC parziale ≈ +4,6 € (28/12). Totale realizzato ≈ 0/+2 €. Vincenti 1 su 5. Recupero cumulato dal 23/11 ≈ 0 € su 1.770 €.
+- Segnali dei controlli: nessuno preso (tetto 400 € → guadagno all'obiettivo quasi sempre < 25 €). Segnale non preso ANF 16/12 avrebbe raggiunto l'obiettivo.
+- Ordini/commissioni registrati a dicembre ≈ 11 (MRVL acquisto, Leonardo ×2, TRV, Core World 400 €, Gilead, MDT, NVDA ×2, MRVL e WDC vendite) ≈ 11 € (piano di accumulo del 16/12 senza commissioni). Ritmo 2026 ≈ 33 €/mese → risparmio ≈ 22 €. Obiettivo "sotto 10 €" mancato di poco.
+- Minusvalenze: ≈ 1.134 € iniziali, praticamente invariate (≈ 1.130-1.135 €; scadenza 2030). Tasse risparmiate ≈ 0-1 €.
+- Posizioni aperte: WDC ≈3,5 az. (pareggio ≈338 $, 31/12 346,05 $); NVDA ≈6,4 az. (pareggio ≈143 $, 134,85 $); INOD (30,34 $); MDT 1,13 az. (92,60 $); Xiaomi; ETF.
+- ETF: iShares Core MSCI World 128,70 → 133,38 € (+3,6% nel mese); piano di accumulo del 16/12 eseguito (≈ +270 €).
+- Xiaomi: 26,72 → 24,46 HKD (−8,5%), ≈ 2,96 €; tenuta a lungo termine (piano di riduzione sospeso dall'utente). Consegne di dicembre in arrivo.
+- Errori del mese: 2 mediate su Nvidia (400 €, budget swing esaurito il 17/12); stop sopra il prezzo (Leonardo); obiettivi toccati senza ordini limite (Travelers 7/12, WDC 372-380 $ il 17/12, ≈ −50 € di plusvalenza persa); acquisto Marvell prima dei risultati.
+- Obiettivi di gennaio: 1) prima plusvalenza vera con le nuove regole (≥ 25 € netti); 2) ordine collegato (stop + vendita limite a +1R) inserito SUBITO a ogni ingresso, e vendite limite su WDC metà 372 $ / NVDA metà 155 $; 3) commissioni ≤ 10 €, riserva ≥ 1.000 €, nessuna mediata.
